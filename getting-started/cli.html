@@ -23,18 +23,18 @@
       
       
       <link rel="icon" href="../assets/favicon.ico">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.1">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
-        <title>Command Line Interface - A Modular Toolkit for Bruker MRI raw-data handling.</title>
+        <title>Command line - BrkRaw 0.6</title>
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -88,7 +88,7 @@
 
 <header class="md-header" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="Header">
-    <a href="../index.html" title="A Modular Toolkit for Bruker MRI raw-data handling." class="md-header__button md-logo" aria-label="A Modular Toolkit for Bruker MRI raw-data handling." data-md-component="logo">
+    <a href="../index.html" title="BrkRaw 0.6" class="md-header__button md-logo" aria-label="BrkRaw 0.6" data-md-component="logo">
       
   <img src="../assets/brkraw-logo.svg" alt="logo">
 
@@ -101,13 +101,13 @@
       <div class="md-header__ellipsis">
         <div class="md-header__topic">
           <span class="md-ellipsis">
-            A Modular Toolkit for Bruker MRI raw-data handling.
+            BrkRaw 0.6
           </span>
         </div>
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Command Line Interface
+              Command line
             
           </span>
         </div>
@@ -236,7 +236,7 @@
           
   
   
-  Getting Started
+  Getting started
 
         </a>
       </li>
@@ -256,7 +256,7 @@
           
   
   
-  CLI Reference
+  CLI reference
 
         </a>
       </li>
@@ -276,7 +276,7 @@
           
   
   
-  API Reference
+  API reference
 
         </a>
       </li>
@@ -316,7 +316,7 @@
           
   
   
-  Developer Guide
+  Developer guide
 
         </a>
       </li>
@@ -346,12 +346,12 @@
 
 <nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href="../index.html" title="A Modular Toolkit for Bruker MRI raw-data handling." class="md-nav__button md-logo" aria-label="A Modular Toolkit for Bruker MRI raw-data handling." data-md-component="logo">
+    <a href="../index.html" title="BrkRaw 0.6" class="md-nav__button md-logo" aria-label="BrkRaw 0.6" data-md-component="logo">
       
   <img src="../assets/brkraw-logo.svg" alt="logo">
 
     </a>
-    A Modular Toolkit for Bruker MRI raw-data handling.
+    BrkRaw 0.6
   </label>
   
     <div class="md-nav__source">
@@ -430,7 +430,7 @@
   <span class="md-ellipsis">
     
   
-    Getting Started
+    Getting started
   
 
     
@@ -446,7 +446,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Getting Started
+    Getting started
   
 
           </label>
@@ -503,7 +503,7 @@
   <span class="md-ellipsis">
     
   
-    Command Line Interface
+    Command line
   
 
     
@@ -521,7 +521,7 @@
   <span class="md-ellipsis">
     
   
-    Command Line Interface
+    Command line
   
 
     
@@ -591,10 +591,21 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#convert-multiple-studies-brkraw-convert-batch" class="md-nav__link">
+  <a href="#convert-many-studies-brkraw-convert-batch" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Convert multiple studies (brkraw convert-batch)
+        Convert many studies (brkraw convert --batch)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#share-a-study-brkraw-prune" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Share a study (brkraw prune)
       
     </span>
   </a>
@@ -713,7 +724,7 @@
   <span class="md-ellipsis">
     
   
-    Graphical User Interface
+    Graphical user interface
   
 
     
@@ -769,7 +780,35 @@
   <span class="md-ellipsis">
     
   
-    User Configuration
+    User configuration
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="migrating.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Migrating to 0.6
   
 
     
@@ -820,7 +859,7 @@
   <span class="md-ellipsis">
     
   
-    CLI Reference
+    CLI reference
   
 
     
@@ -836,7 +875,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    CLI Reference
+    CLI reference
   
 
           </label>
@@ -856,7 +895,7 @@
   <span class="md-ellipsis">
     
   
-    overview
+    Overview
   
 
     
@@ -876,43 +915,31 @@
   
   
   
-    <li class="md-nav__item">
-      <a href="../cli/init.html" class="md-nav__link">
+    
+    
+    
+    
+      
+      
         
-  
-  
-  <span class="md-ellipsis">
+      
     
-  
-    init
-  
-
     
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
             
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../cli/session.html" class="md-nav__link">
-        
   
   
   <span class="md-ellipsis">
     
   
-    session
+    Data
   
 
     
@@ -920,11 +947,19 @@
   
   
 
-      </a>
-    </li>
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Data
   
 
-              
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
             
               
                 
@@ -1038,6 +1073,66 @@
 
               
             
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Workspace
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Workspace
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
               
                 
   
@@ -1045,14 +1140,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../cli/cache.html" class="md-nav__link">
+      <a href="../cli/init.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    cache
+    init
   
 
     
@@ -1093,6 +1188,122 @@
   
 
               
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cli/cache.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    cache
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cli/session.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    session
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_4" id="__nav_3_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Extensions
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Extensions
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
             
               
                 
@@ -1156,6 +1367,14 @@
     </li>
   
 
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
     
       
       
@@ -1187,7 +1406,7 @@
   <span class="md-ellipsis">
     
   
-    API Reference
+    API reference
   
 
     
@@ -1203,7 +1422,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    API Reference
+    API reference
   
 
           </label>
@@ -1223,7 +1442,7 @@
   <span class="md-ellipsis">
     
   
-    overview
+    Overview
   
 
     
@@ -1251,7 +1470,7 @@
   <span class="md-ellipsis">
     
   
-    data access
+    Data access
   
 
     
@@ -1279,7 +1498,7 @@
   <span class="md-ellipsis">
     
   
-    info and params
+    Info and params
   
 
     
@@ -1307,7 +1526,7 @@
   <span class="md-ellipsis">
     
   
-    convert
+    Convert
   
 
     
@@ -1335,7 +1554,7 @@
   <span class="md-ellipsis">
     
   
-    prune
+    Prune
   
 
     
@@ -1363,7 +1582,7 @@
   <span class="md-ellipsis">
     
   
-    layout
+    Layout
   
 
     
@@ -1391,7 +1610,7 @@
   <span class="md-ellipsis">
     
   
-    addon
+    Addon
   
 
     
@@ -1419,7 +1638,7 @@
   <span class="md-ellipsis">
     
   
-    hook
+    Hook
   
 
     
@@ -1555,34 +1774,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../extensions/cli-extensions.html" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    CLI plugins (overview)
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../extensions/rules.html" class="md-nav__link">
         
   
@@ -1619,6 +1810,34 @@
     
   
     Specs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../extensions/pruner-specs.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pruner specs
   
 
     
@@ -1688,34 +1907,6 @@
 
               
             
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../extensions/hook-packages.html" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Hook packages (overview)
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
           </ul>
         </nav>
       
@@ -1753,7 +1944,7 @@
   <span class="md-ellipsis">
     
   
-    Developer Guide
+    Developer guide
   
 
     
@@ -1769,7 +1960,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Developer Guide
+    Developer guide
   
 
           </label>
@@ -1901,7 +2092,7 @@
   <span class="md-ellipsis">
     
   
-    Roadmap
+    Integration test plan (proposal)
   
 
     
@@ -1930,6 +2121,34 @@
     
   
     Documentation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../dev/releasing.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Releasing
   
 
     
@@ -2049,10 +2268,21 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#convert-multiple-studies-brkraw-convert-batch" class="md-nav__link">
+  <a href="#convert-many-studies-brkraw-convert-batch" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Convert multiple studies (brkraw convert-batch)
+        Convert many studies (brkraw convert --batch)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#share-a-study-brkraw-prune" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Share a study (brkraw prune)
       
     </span>
   </a>
@@ -2143,50 +2373,56 @@
 <h1 id="command-line-interface-cli">Command Line Interface (CLI)<a class="headerlink" href="#command-line-interface-cli" title="Permanent link">&para;</a></h1>
 <p>This page provides a quick-start overview of the BrkRaw Command Line Interface (CLI).
 The CLI is designed for interactive inspection and lightweight conversion of
-Paravision datasets, with support for extensible rules, specs, and sequence-specific hooks.</p>
+ParaVision datasets, with support for extensible rules, specs, and sequence-specific hooks.</p>
 <hr />
 <h2 id="inspect-a-dataset-brkraw-info">Inspect a dataset (brkraw info)<a class="headerlink" href="#inspect-a-dataset-brkraw-info" title="Permanent link">&para;</a></h2>
-<p>Print a structured overview of a Paravision dataset, including
+<p>Print a structured overview of a ParaVision dataset, including
 study-level and scan-level information.</p>
 <div class="highlight"><pre><span></span><code>brkraw<span class="w"> </span>info<span class="w"> </span>/path/to/study
 </code></pre></div>
 <p>This command works with dataset directories, zip archives, and
-Paravision-exported <code>.PvDatasets</code> files.</p>
-<p>To include detailed scan and reconstruction information:</p>
-<div class="highlight"><pre><span></span><code>brkraw<span class="w"> </span>info<span class="w"> </span>/path/to/study<span class="w"> </span>--scope<span class="w"> </span>full
+ParaVision-exported <code>.PvDatasets</code> files.</p>
+<p>The default scope (<code>full</code>) shows the study and every scan. To see only the
+study, or to include reco entries (with each reco's frame axes, such as
+<code>echo(2), cycle(3)</code>):</p>
+<div class="highlight"><pre><span></span><code>brkraw<span class="w"> </span>info<span class="w"> </span>/path/to/study<span class="w"> </span>--scope<span class="w"> </span>study
+brkraw<span class="w"> </span>info<span class="w"> </span>/path/to/study<span class="w"> </span>--show-reco
 </code></pre></div>
 <hr />
 <h2 id="inspect-scan-parameters-brkraw-params">Inspect scan parameters (brkraw params)<a class="headerlink" href="#inspect-scan-parameters-brkraw-params" title="Permanent link">&para;</a></h2>
-<p>Search acquisition or reconstruction parameters from Paravision parameter files
+<p>Search acquisition or reconstruction parameters from ParaVision parameter files
 (e.g. <code>method</code>, <code>acqp</code>, <code>visu_pars</code>, <code>reco</code>).</p>
-<p>Search for a parameter key across the study:</p>
-<div class="highlight"><pre><span></span><code>brkraw<span class="w"> </span>params<span class="w"> </span>/path/to/study<span class="w"> </span>-k<span class="w"> </span>PVM_RepetitionTime
+<p>Search for a parameter key in one scan (a scan ID is needed; with only a study
+path the result is <code>(none)</code>):</p>
+<div class="highlight"><pre><span></span><code>brkraw<span class="w"> </span>params<span class="w"> </span>/path/to/study<span class="w"> </span>-k<span class="w"> </span>PVM_RepetitionTime<span class="w"> </span>-s<span class="w"> </span><span class="m">3</span>
 </code></pre></div>
-<p>Limit the search to a specific scan:</p>
+<p>Select the scan with <code>-s</code> / <code>--scan-id</code>; the long form is the same:</p>
 <div class="highlight"><pre><span></span><code>brkraw<span class="w"> </span>params<span class="w"> </span>/path/to/study<span class="w"> </span>-k<span class="w"> </span>PVM_RepetitionTime<span class="w"> </span>--scan-id<span class="w"> </span><span class="m">3</span>
 </code></pre></div>
 <p>Limit the search to a specific reconstruction within a scan:</p>
 <div class="highlight"><pre><span></span><code>brkraw<span class="w"> </span>params<span class="w"> </span>/path/to/study<span class="w"> </span>-k<span class="w"> </span>PVM_RepetitionTime<span class="w"> </span>--scan-id<span class="w"> </span><span class="m">3</span><span class="w"> </span>--reco-id<span class="w"> </span><span class="m">1</span>
 </code></pre></div>
 <p>Restrict the search to specific parameter files:</p>
-<div class="highlight"><pre><span></span><code>brkraw<span class="w"> </span>params<span class="w"> </span>/path/to/study<span class="w"> </span>-k<span class="w"> </span>PVM_RepetitionTime<span class="w"> </span>--file<span class="w"> </span>method<span class="w"> </span>acqp
+<div class="highlight"><pre><span></span><code>brkraw<span class="w"> </span>params<span class="w"> </span>/path/to/study<span class="w"> </span>-k<span class="w"> </span>PVM_RepetitionTime<span class="w"> </span>-s<span class="w"> </span><span class="m">3</span><span class="w"> </span>--file<span class="w"> </span>method<span class="w"> </span>acqp
 </code></pre></div>
 <p>This command is useful for inspecting protocol settings and understanding
 how acquisition and reconstruction parameters vary before conversion.</p>
 <hr />
 <h2 id="convert-a-scan-to-nifti-brkraw-convert">Convert a scan to NIfTI (brkraw convert)<a class="headerlink" href="#convert-a-scan-to-nifti-brkraw-convert" title="Permanent link">&para;</a></h2>
-<p>Convert a single scan using the default reconstruction.</p>
+<p>Convert one scan (every reco of it):</p>
 <div class="highlight"><pre><span></span><code>brkraw<span class="w"> </span>convert<span class="w"> </span>/path/to/study<span class="w"> </span>--scan-id<span class="w"> </span><span class="m">3</span>
 </code></pre></div>
-<p>If <code>--scan-id</code> is supplied without <code>--reco-id</code>, BrkRaw converts all available recos.</p>
+<p>Without <code>--reco-id</code>, brkraw converts every reco of the scan; without
+<code>--scan-id</code>, every scan.</p>
 <p>Specify a reconstruction ID and output directory:</p>
 <div class="highlight"><pre><span></span><code>brkraw<span class="w"> </span>convert<span class="w"> </span>/path/to/study<span class="w"> </span><span class="se">\</span>
 <span class="w">    </span>--scan-id<span class="w"> </span><span class="m">3</span><span class="w"> </span><span class="se">\</span>
 <span class="w">    </span>--reco-id<span class="w"> </span><span class="m">1</span><span class="w"> </span><span class="se">\</span>
 <span class="w">    </span>--output<span class="w"> </span>./nifti_out
 </code></pre></div>
-<p>Output filenames and directory structure are controlled by the
-configured layout entries and templates.</p>
+<p>Output file names and folders come from the config layout, or from a context
+map next to the dataset (see <a href="../extensions/layout.html">Layout and naming</a> and
+<a href="bids.html">BIDS integration</a>).</p>
 <hr />
 <h2 id="generate-sidecar-metadata">Generate sidecar metadata<a class="headerlink" href="#generate-sidecar-metadata" title="Permanent link">&para;</a></h2>
 <p>Write metadata sidecars alongside the converted NIfTI files.</p>
@@ -2195,41 +2431,32 @@ configured layout entries and templates.</p>
 <span class="w">    </span>--reco-id<span class="w"> </span><span class="m">1</span><span class="w"> </span><span class="se">\</span>
 <span class="w">    </span>--sidecar
 </code></pre></div>
-<p>The content of sidecar metadata is determined by context maps,
-rules, and specs.</p>
+<p>The sidecar content comes from the metadata spec (installed with
+<code>brkraw init --install-default</code>) plus the <code>sidecar</code> fields of a context map.</p>
 <hr />
-<h2 id="convert-multiple-studies-brkraw-convert-batch">Convert multiple studies (brkraw convert-batch)<a class="headerlink" href="#convert-multiple-studies-brkraw-convert-batch" title="Permanent link">&para;</a></h2>
-<p>Convert all Bruker studies located under a root directory. This command is intended
-for batch-style conversion when multiple studies are organized under a common folder.</p>
-<p>The target path should be a directory containing one or more Paravision studies.</p>
-<div class="highlight"><pre><span></span><code>brkraw<span class="w"> </span>convert-batch<span class="w"> </span>/path/to/root_folder
+<h2 id="convert-many-studies-brkraw-convert-batch">Convert many studies (brkraw convert --batch)<a class="headerlink" href="#convert-many-studies-brkraw-convert-batch" title="Permanent link">&para;</a></h2>
+<p>Convert every study in a folder (sub-folders and <code>.zip</code> files directly under
+it):</p>
+<div class="highlight"><pre><span></span><code>brkraw<span class="w"> </span>convert<span class="w"> </span>/path/to/studies<span class="w"> </span>--batch<span class="w"> </span>--output<span class="w"> </span>./converted<span class="w"> </span>--sidecar
 </code></pre></div>
-<p>By default, each detected study is converted using the configured rules, specs,
-and hooks.</p>
-<p>Common options:</p>
-<ul>
-<li><code>-o, --output</code>: Output directory for converted files</li>
-<li><code>--sidecar</code>: Generate metadata sidecars</li>
-<li><code>--context-map</code>: Override the context map used for conversion</li>
-<li><code>--hook-arg</code>, <code>--hook-args-yaml</code>: Pass arguments to conversion hooks</li>
-<li><code>--space</code>: Select output coordinate space (<code>raw</code>, <code>scanner</code>, <code>subject_ras</code>)</li>
-<li><code>--no-convert</code>: Parse metadata and generate sidecars without converting images</li>
-</ul>
-<p>Example with explicit output directory and sidecar generation:</p>
-<div class="highlight"><pre><span></span><code>brkraw<span class="w"> </span>convert-batch<span class="w"> </span>/path/to/root_folder<span class="w"> </span><span class="se">\</span>
-<span class="w">    </span>--output<span class="w"> </span>./converted<span class="w"> </span><span class="se">\</span>
-<span class="w">    </span>--sidecar
+<p>Each study uses its own same-name context map, if any. The other <code>convert</code>
+options apply to every study; <code>-s</code>, <code>-r</code> and <code>-M</code> cannot be used with
+<code>--batch</code>. See <a href="../cli/convert.html">convert</a>.</p>
+<hr />
+<h2 id="share-a-study-brkraw-prune">Share a study (brkraw prune)<a class="headerlink" href="#share-a-study-brkraw-prune" title="Permanent link">&para;</a></h2>
+<p>Copy a study, or chosen scans, into one zip:</p>
+<div class="highlight"><pre><span></span><code>brkraw<span class="w"> </span>prune<span class="w"> </span>/path/to/study<span class="w"> </span>-s<span class="w"> </span><span class="m">3</span><span class="w"> </span><span class="m">5</span><span class="w">                           </span><span class="c1"># values unchanged</span>
+brkraw<span class="w"> </span>prune<span class="w"> </span>/path/to/study<span class="w"> </span>--anonymize<span class="w"> </span>--subject-id<span class="w"> </span>M01<span class="w">     </span><span class="c1"># example anonymization</span>
 </code></pre></div>
-<p>This command is useful for converting large collections of studies in a
-consistent and reproducible manner.</p>
-<p>For large-scale automation, consider using the Python API.</p>
+<p>Nothing is anonymized unless you ask for it. See <a href="../cli/prune.html">prune</a>.</p>
 <hr />
 <h2 id="install-and-manage-hooks">Install and manage hooks<a class="headerlink" href="#install-and-manage-hooks" title="Permanent link">&para;</a></h2>
 <p>BrkRaw supports optional, installable hooks that extend conversion and
 reconstruction workflows for specific modalities or sequences (e.g. MRS, DTI).</p>
 <div class="admonition note">
 <p class="admonition-title">Available hook packages</p>
-<p>Currently installable hook packages include <code>brkraw-mrs</code> and <code>brkraw-dti</code>.</p>
+<p>Currently installable hook packages include <code>brkraw-mrs</code>, <code>brkraw-dti</code>
+and <code>brkraw-sordino</code>.</p>
 </div>
 <h3 id="install-a-hook">Install a hook<a class="headerlink" href="#install-a-hook" title="Permanent link">&para;</a></h3>
 <p>First, install the hook package using pip:</p>
@@ -2239,14 +2466,14 @@ reconstruction workflows for specific modalities or sequences (e.g. MRS, DTI).</
 <div class="highlight"><pre><span></span><code>brkraw<span class="w"> </span>hook<span class="w"> </span>install<span class="w"> </span>&lt;hook-name&gt;
 </code></pre></div>
 <p>Once a hook is installed, it is automatically applied during conversion.
-You can use <code>brkraw convert</code> or <code>brkraw convert-batch</code> as usual, without changing your workflow.</p>
+You can use <code>brkraw convert</code> (with or without <code>--batch</code>) as usual, without changing your workflow.</p>
 <div class="highlight"><pre><span></span><code>brkraw<span class="w"> </span>convert<span class="w"> </span>/path/to/study<span class="w"> </span>--scan-id<span class="w"> </span><span class="m">3</span>
 </code></pre></div>
 <p>If a hook requires additional options, pass them explicitly using
 <code>--hook-arg</code> or <code>--hook-args-yaml</code>:</p>
 <div class="highlight"><pre><span></span><code>brkraw<span class="w"> </span>convert<span class="w"> </span>/path/to/study<span class="w"> </span><span class="se">\</span>
 <span class="w">    </span>--scan-id<span class="w"> </span><span class="m">3</span><span class="w"> </span><span class="se">\</span>
-<span class="w">    </span>--hook-arg<span class="w"> </span><span class="s2">&quot;&lt;hook-name&gt;:key=value&quot;</span>
+<span class="w">    </span>--hook-arg<span class="w"> </span><span class="s2">"&lt;hook-name&gt;:key=value"</span>
 </code></pre></div>
 <p>Hook-specific arguments and supported options are documented by each hook package.</p>
 <h3 id="list-installed-hooks">List installed hooks<a class="headerlink" href="#list-installed-hooks" title="Permanent link">&para;</a></h3>
@@ -2325,10 +2552,10 @@ use the Python API instead.</p>
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.top", "navigation.sections", "navigation.instant", "navigation.instant.prefetch", "search.highlight", "search.share"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.top", "navigation.sections", "navigation.instant", "navigation.instant.prefetch", "search.highlight", "search.share"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
   </body>

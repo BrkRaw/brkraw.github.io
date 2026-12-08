@@ -23,18 +23,18 @@
       
       
       <link rel="icon" href="../assets/favicon.ico">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.1">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
-        <title>convert - A Modular Toolkit for Bruker MRI raw-data handling.</title>
+        <title>convert - BrkRaw 0.6</title>
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -74,7 +74,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#convert-convert-batch" class="md-skip">
+        <a href="#convert" class="md-skip">
           Skip to content
         </a>
       
@@ -88,7 +88,7 @@
 
 <header class="md-header" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="Header">
-    <a href="../index.html" title="A Modular Toolkit for Bruker MRI raw-data handling." class="md-header__button md-logo" aria-label="A Modular Toolkit for Bruker MRI raw-data handling." data-md-component="logo">
+    <a href="../index.html" title="BrkRaw 0.6" class="md-header__button md-logo" aria-label="BrkRaw 0.6" data-md-component="logo">
       
   <img src="../assets/brkraw-logo.svg" alt="logo">
 
@@ -101,7 +101,7 @@
       <div class="md-header__ellipsis">
         <div class="md-header__topic">
           <span class="md-ellipsis">
-            A Modular Toolkit for Bruker MRI raw-data handling.
+            BrkRaw 0.6
           </span>
         </div>
         <div class="md-header__topic" data-md-component="header-topic">
@@ -234,7 +234,7 @@
           
   
   
-  Getting Started
+  Getting started
 
         </a>
       </li>
@@ -256,7 +256,7 @@
           
   
   
-  CLI Reference
+  CLI reference
 
         </a>
       </li>
@@ -276,7 +276,7 @@
           
   
   
-  API Reference
+  API reference
 
         </a>
       </li>
@@ -316,7 +316,7 @@
           
   
   
-  Developer Guide
+  Developer guide
 
         </a>
       </li>
@@ -346,12 +346,12 @@
 
 <nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href="../index.html" title="A Modular Toolkit for Bruker MRI raw-data handling." class="md-nav__button md-logo" aria-label="A Modular Toolkit for Bruker MRI raw-data handling." data-md-component="logo">
+    <a href="../index.html" title="BrkRaw 0.6" class="md-nav__button md-logo" aria-label="BrkRaw 0.6" data-md-component="logo">
       
   <img src="../assets/brkraw-logo.svg" alt="logo">
 
     </a>
-    A Modular Toolkit for Bruker MRI raw-data handling.
+    BrkRaw 0.6
   </label>
   
     <div class="md-nav__source">
@@ -425,7 +425,7 @@
   <span class="md-ellipsis">
     
   
-    Getting Started
+    Getting started
   
 
     
@@ -441,7 +441,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Getting Started
+    Getting started
   
 
           </label>
@@ -489,7 +489,7 @@
   <span class="md-ellipsis">
     
   
-    Command Line Interface
+    Command line
   
 
     
@@ -545,7 +545,7 @@
   <span class="md-ellipsis">
     
   
-    Graphical User Interface
+    Graphical user interface
   
 
     
@@ -601,7 +601,35 @@
   <span class="md-ellipsis">
     
   
-    User Configuration
+    User configuration
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../getting-started/migrating.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Migrating to 0.6
   
 
     
@@ -657,7 +685,7 @@
   <span class="md-ellipsis">
     
   
-    CLI Reference
+    CLI reference
   
 
     
@@ -673,7 +701,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    CLI Reference
+    CLI reference
   
 
           </label>
@@ -693,7 +721,7 @@
   <span class="md-ellipsis">
     
   
-    overview
+    Overview
   
 
     
@@ -711,45 +739,38 @@
                 
   
   
+    
   
   
-    <li class="md-nav__item">
-      <a href="init.html" class="md-nav__link">
+  
+    
+    
+    
+    
+      
+      
         
-  
-  
-  <span class="md-ellipsis">
+          
+          
+        
+      
     
-  
-    init
-  
-
     
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3_2" id="__nav_3_2_label" tabindex="">
             
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="session.html" class="md-nav__link">
-        
   
   
   <span class="md-ellipsis">
     
   
-    session
+    Data
   
 
     
@@ -757,11 +778,19 @@
   
   
 
-      </a>
-    </li>
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Data
   
 
-              
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
             
               
                 
@@ -886,22 +915,33 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#brkraw-convert" class="md-nav__link">
+  <a href="#selection" class="md-nav__link">
     <span class="md-ellipsis">
       
-        brkraw convert
+        Selection
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="brkraw convert">
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#output" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Output
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Output">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#basic-usage" class="md-nav__link">
+  <a href="#how-files-are-named" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Basic usage
+        How files are named
       
     </span>
   </a>
@@ -914,161 +954,44 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#scan-and-reco-selection" class="md-nav__link">
+  <a href="#metadata" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Scan and reco selection
+        Metadata
       
     </span>
   </a>
-  
-    <nav class="md-nav" aria-label="Scan and reco selection">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#-scan-id" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        --scan-id
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#-reco-id" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        --reco-id
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#output-control" class="md-nav__link">
+  <a href="#orientation" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Output control
+        Orientation
       
     </span>
   </a>
-  
-    <nav class="md-nav" aria-label="Output control">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#-o-output" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        -o, --output
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#-prefix" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        --prefix
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#name-de-duplication" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Name de-duplication
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#-no-compress" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        --no-compress
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#sidecar-metadata" class="md-nav__link">
+  <a href="#data" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Sidecar metadata
+        Data
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Sidecar metadata">
+    <nav class="md-nav" aria-label="Data">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#-sidecar" class="md-nav__link">
+  <a href="#intensity-scaling" class="md-nav__link">
     <span class="md-ellipsis">
       
-        --sidecar
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#-no-convert" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        --no-convert
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#context-maps" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Context maps
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Context maps">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#-context-map" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        --context-map
+        Intensity scaling
       
     </span>
   </a>
@@ -1089,141 +1012,24 @@
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Hooks">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#-hook-arg" class="md-nav__link">
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#nifti-header" class="md-nav__link">
     <span class="md-ellipsis">
       
-        --hook-arg
+        NIfTI header
       
     </span>
   </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#-hook-args-yaml" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        --hook-args-yaml
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#affines-units-and-headers" class="md-nav__link">
+  <a href="#config-folder" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Affines, units, and headers
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Affines, units, and headers">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#-space" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        --space
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#-override-subject-type-override-subject-pose" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        --override-subject-type / --override-subject-pose
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#-xyz-units-t-units" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        --xyz-units / --t-units
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#-header" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        --header
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#multi-dimensional-data" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Multi-dimensional data
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Multi-dimensional data">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#-flatten-fg" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        --flatten-fg
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#-cycle-index-cycle-count" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        --cycle-index / --cycle-count
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#brkraw-convert-batch" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        brkraw convert-batch
+        Config folder
       
     </span>
   </a>
@@ -1278,6 +1084,69 @@
 
               
             
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_3" id="__nav_3_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Workspace
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Workspace
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
               
                 
   
@@ -1285,14 +1154,14 @@
   
   
     <li class="md-nav__item">
-      <a href="cache.html" class="md-nav__link">
+      <a href="init.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    cache
+    init
   
 
     
@@ -1333,6 +1202,125 @@
   
 
               
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="cache.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    cache
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="session.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    session
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_4" id="__nav_3_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Extensions
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Extensions
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
             
               
                 
@@ -1396,6 +1384,14 @@
     </li>
   
 
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
     
       
       
@@ -1427,7 +1423,7 @@
   <span class="md-ellipsis">
     
   
-    API Reference
+    API reference
   
 
     
@@ -1443,7 +1439,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    API Reference
+    API reference
   
 
           </label>
@@ -1463,7 +1459,7 @@
   <span class="md-ellipsis">
     
   
-    overview
+    Overview
   
 
     
@@ -1491,7 +1487,7 @@
   <span class="md-ellipsis">
     
   
-    data access
+    Data access
   
 
     
@@ -1519,7 +1515,7 @@
   <span class="md-ellipsis">
     
   
-    info and params
+    Info and params
   
 
     
@@ -1547,7 +1543,7 @@
   <span class="md-ellipsis">
     
   
-    convert
+    Convert
   
 
     
@@ -1575,7 +1571,7 @@
   <span class="md-ellipsis">
     
   
-    prune
+    Prune
   
 
     
@@ -1603,7 +1599,7 @@
   <span class="md-ellipsis">
     
   
-    layout
+    Layout
   
 
     
@@ -1631,7 +1627,7 @@
   <span class="md-ellipsis">
     
   
-    addon
+    Addon
   
 
     
@@ -1659,7 +1655,7 @@
   <span class="md-ellipsis">
     
   
-    hook
+    Hook
   
 
     
@@ -1795,34 +1791,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../extensions/cli-extensions.html" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    CLI plugins (overview)
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../extensions/rules.html" class="md-nav__link">
         
   
@@ -1859,6 +1827,34 @@
     
   
     Specs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../extensions/pruner-specs.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pruner specs
   
 
     
@@ -1928,34 +1924,6 @@
 
               
             
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../extensions/hook-packages.html" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Hook packages (overview)
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
           </ul>
         </nav>
       
@@ -1993,7 +1961,7 @@
   <span class="md-ellipsis">
     
   
-    Developer Guide
+    Developer guide
   
 
     
@@ -2009,7 +1977,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Developer Guide
+    Developer guide
   
 
           </label>
@@ -2141,7 +2109,7 @@
   <span class="md-ellipsis">
     
   
-    Roadmap
+    Integration test plan (proposal)
   
 
     
@@ -2170,6 +2138,34 @@
     
   
     Documentation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../dev/releasing.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Releasing
   
 
     
@@ -2245,22 +2241,33 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#brkraw-convert" class="md-nav__link">
+  <a href="#selection" class="md-nav__link">
     <span class="md-ellipsis">
       
-        brkraw convert
+        Selection
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="brkraw convert">
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#output" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Output
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Output">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#basic-usage" class="md-nav__link">
+  <a href="#how-files-are-named" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Basic usage
+        How files are named
       
     </span>
   </a>
@@ -2273,161 +2280,44 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#scan-and-reco-selection" class="md-nav__link">
+  <a href="#metadata" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Scan and reco selection
+        Metadata
       
     </span>
   </a>
-  
-    <nav class="md-nav" aria-label="Scan and reco selection">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#-scan-id" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        --scan-id
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#-reco-id" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        --reco-id
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#output-control" class="md-nav__link">
+  <a href="#orientation" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Output control
+        Orientation
       
     </span>
   </a>
-  
-    <nav class="md-nav" aria-label="Output control">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#-o-output" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        -o, --output
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#-prefix" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        --prefix
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#name-de-duplication" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Name de-duplication
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#-no-compress" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        --no-compress
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#sidecar-metadata" class="md-nav__link">
+  <a href="#data" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Sidecar metadata
+        Data
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Sidecar metadata">
+    <nav class="md-nav" aria-label="Data">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#-sidecar" class="md-nav__link">
+  <a href="#intensity-scaling" class="md-nav__link">
     <span class="md-ellipsis">
       
-        --sidecar
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#-no-convert" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        --no-convert
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#context-maps" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Context maps
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Context maps">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#-context-map" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        --context-map
+        Intensity scaling
       
     </span>
   </a>
@@ -2448,141 +2338,24 @@
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Hooks">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#-hook-arg" class="md-nav__link">
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#nifti-header" class="md-nav__link">
     <span class="md-ellipsis">
       
-        --hook-arg
+        NIfTI header
       
     </span>
   </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#-hook-args-yaml" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        --hook-args-yaml
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#affines-units-and-headers" class="md-nav__link">
+  <a href="#config-folder" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Affines, units, and headers
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Affines, units, and headers">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#-space" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        --space
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#-override-subject-type-override-subject-pose" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        --override-subject-type / --override-subject-pose
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#-xyz-units-t-units" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        --xyz-units / --t-units
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#-header" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        --header
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#multi-dimensional-data" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Multi-dimensional data
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="Multi-dimensional data">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#-flatten-fg" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        --flatten-fg
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#-cycle-index-cycle-count" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        --cycle-index / --cycle-count
-      
-    </span>
-  </a>
-  
-</li>
-        
-      </ul>
-    </nav>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#brkraw-convert-batch" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        brkraw convert-batch
+        Config folder
       
     </span>
   </a>
@@ -2620,181 +2393,259 @@
   
 
 
-<h1 id="convert-convert-batch">convert / convert-batch<a class="headerlink" href="#convert-convert-batch" title="Permanent link">&para;</a></h1>
-<p>Convert Bruker Paravision scans into NIfTI files, optionally writing JSON sidecars and applying hooks.</p>
-<hr />
-<h2 id="brkraw-convert">brkraw convert<a class="headerlink" href="#brkraw-convert" title="Permanent link">&para;</a></h2>
-<h3 id="basic-usage">Basic usage<a class="headerlink" href="#basic-usage" title="Permanent link">&para;</a></h3>
-<p>Convert a single scan/reco:</p>
-<div class="highlight"><pre><span></span><code>brkraw<span class="w"> </span>convert<span class="w"> </span>/path/to/study<span class="w"> </span>--scan-id<span class="w"> </span><span class="m">3</span><span class="w"> </span>--reco-id<span class="w"> </span><span class="m">1</span>
+<h1 id="convert">convert<a class="headerlink" href="#convert" title="Permanent link">&para;</a></h1>
+<p>Convert ParaVision scans to NIfTI files, optionally with JSON sidecars.</p>
+<div class="highlight"><pre><span></span><code>brkraw<span class="w"> </span>convert<span class="w"> </span>/path/to/study<span class="w">                    </span><span class="c1"># every scan and reco</span>
+brkraw<span class="w"> </span>convert<span class="w"> </span>/path/to/study<span class="w"> </span>-s<span class="w"> </span><span class="m">3</span><span class="w"> </span>-r<span class="w"> </span><span class="m">1</span><span class="w"> </span>-o<span class="w"> </span>out/<span class="w">  </span><span class="c1"># one scan, one reco</span>
+brkraw<span class="w"> </span>convert<span class="w"> </span>/path/to/study<span class="w"> </span>-s<span class="w"> </span><span class="m">3</span><span class="w"> </span><span class="m">4</span><span class="w"> </span><span class="m">5</span><span class="w"> </span>-o<span class="w"> </span>out/<span class="w">   </span><span class="c1"># three scans (also -s 3,4,5)</span>
+brkraw<span class="w"> </span>convert<span class="w"> </span>/path/to/studies<span class="w"> </span>--batch<span class="w"> </span>-o<span class="w"> </span>out/<span class="w">  </span><span class="c1"># every study in a folder</span>
 </code></pre></div>
-<p>If <code>path</code> is omitted, <code>BRKRAW_PATH</code> is used.</p>
-<hr />
-<h2 id="scan-and-reco-selection">Scan and reco selection<a class="headerlink" href="#scan-and-reco-selection" title="Permanent link">&para;</a></h2>
-<h3 id="-scan-id">--scan-id<a class="headerlink" href="#-scan-id" title="Permanent link">&para;</a></h3>
-<p>Convert a single scan.</p>
-<p>If omitted, BrkRaw converts all available scans.</p>
-<h3 id="-reco-id">--reco-id<a class="headerlink" href="#-reco-id" title="Permanent link">&para;</a></h3>
-<p>Convert a single reconstruction within the scan.</p>
-<p>If omitted, BrkRaw converts all available reconstructions for each scan.</p>
-<hr />
-<h2 id="output-control">Output control<a class="headerlink" href="#output-control" title="Permanent link">&para;</a></h2>
-<h3 id="-o-output">-o, --output<a class="headerlink" href="#-o-output" title="Permanent link">&para;</a></h3>
-<p>Where to write outputs:</p>
+<p>If the path is omitted, <code>BRKRAW_PATH</code> is used (set with <code>brkraw session</code>),
+or on a scanner console the study open in ParaVision.</p>
+<div class="admonition note">
+<p class="admonition-title">Changed in 0.6.0</p>
+<p><code>brkraw convert-batch</code> became <code>brkraw convert --batch</code>. Context maps use
+the v3 format and are found next to the dataset by name. <code>--axis</code> and
+<code>--frames</code> select frames; <code>--cycle-index</code> / <code>--cycle-count</code> still work
+but are deprecated. See <a href="../getting-started/migrating.html">Migrating to 0.6</a>.</p>
+</div>
+<h2 id="selection">Selection<a class="headerlink" href="#selection" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>-s</code>, <code>--scan-id</code></td>
+<td>Scan ID(s) to convert: <code>-s 3</code>, <code>-s 3 4 5</code> or <code>-s 3,4,5</code>. Without it, every scan is converted. With two or more, <code>--output</code> must be a folder.</td>
+</tr>
+<tr>
+<td><code>-r</code>, <code>--reco-id</code></td>
+<td>Reco ID to convert. Without it, every reco of each scan is converted. With <code>-s</code>, every named scan must have this reco, else nothing is written; without <code>-s</code>, scans that lack it are skipped and a warning names them (no scan with it: nothing is written).</td>
+</tr>
+<tr>
+<td><code>--batch</code></td>
+<td>Convert every dataset in the folder <code>path</code> (sub-folders and <code>.zip</code> files directly under it). Not with <code>-s</code>, <code>-r</code> or <code>-M</code>.</td>
+</tr>
+</tbody>
+</table>
+<p>A scan ID that the dataset does not have stops the run before anything is
+written.</p>
+<p>With <code>--batch</code>, one failed dataset does not stop the others; the run fails
+only when no dataset was converted. Each dataset uses its own same-name
+context map, if any.</p>
+<h2 id="output">Output<a class="headerlink" href="#output" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>-o</code>, <code>--output</code></td>
+<td>A folder, or a <code>.nii</code> / <code>.nii.gz</code> file name for one scan. Without <code>-s</code>, it must be a folder. Folders are created.</td>
+</tr>
+<tr>
+<td><code>--prefix</code></td>
+<td>File name template with <code>{Key}</code> tags of the config layout (may contain <code>/</code>). Not with a file <code>-o</code>. When given, a context map's <code>layout_template</code> is not used.</td>
+</tr>
+<tr>
+<td><code>--no-compress</code></td>
+<td>Write <code>.nii</code> instead of <code>.nii.gz</code>.</td>
+</tr>
+<tr>
+<td><code>-M</code>, <code>--context-map</code></td>
+<td>Context map file to use instead of the same-name file next to the dataset.</td>
+</tr>
+<tr>
+<td><code>--no-context-map</code></td>
+<td>Use no context map, not even the same-name file.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="how-files-are-named">How files are named<a class="headerlink" href="#how-files-are-named" title="Permanent link">&para;</a></h3>
 <ul>
-<li>Directory: write files under that directory.</li>
-<li>File path (<code>.nii</code> / <code>.nii.gz</code>): treated as a base name in the file's parent directory.
-  For multi-slicepack outputs, BrkRaw appends slicepack suffixes.</li>
+<li><strong>With a context map that has <code>layout_template</code>:</strong> the template names every
+  output. All paths are planned first; if two outputs get the same path, or a
+  path (or its sidecar with <code>-c</code>) already exists, nothing is written and the
+  scans are named. <code>on_collision: suffix</code> adds <code>_2</code>, <code>_3</code> … instead. See
+  <a href="../extensions/context-map.html">Context maps</a>.</li>
+<li><strong>Otherwise:</strong> the config layout names the files (see
+  <a href="../extensions/layout.html">Layout and naming</a>). Names that repeat get <code>_2</code>,
+  <code>_3</code> …, or the next <code>{Counter}</code> value when the layout uses <code>{Counter}</code>.
+  Several slice packs get the config's slice pack suffix.</li>
 </ul>
-<p>Examples:</p>
-<div class="highlight"><pre><span></span><code>brkraw<span class="w"> </span>convert<span class="w"> </span>/path/to/study<span class="w"> </span>--scan-id<span class="w"> </span><span class="m">3</span><span class="w"> </span>-o<span class="w"> </span>out/
-brkraw<span class="w"> </span>convert<span class="w"> </span>/path/to/study<span class="w"> </span>--scan-id<span class="w"> </span><span class="m">3</span><span class="w"> </span>-o<span class="w"> </span>scan3.nii.gz
+<p>Invalid characters in names are replaced.</p>
+<h2 id="metadata">Metadata<a class="headerlink" href="#metadata" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>-c</code>, <code>--sidecar</code></td>
+<td>Write a JSON sidecar next to each NIfTI file (metadata spec plus the context map's <code>sidecar</code> fields). Fields whose value is none are left out of the sidecar. An overlay with <code>sidecar: only</code> owns the sidecar: only its fields are written.</td>
+</tr>
+<tr>
+<td><code>--no-convert</code></td>
+<td>Write sidecars only (needs <code>-c</code>).</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition note">
+<p class="admonition-title">Changed in 0.6.1</p>
+<p>Slice spacing of 2D data now uses <code>PVM_SPackArrSliceDistance</code> alone (it
+already includes the gap). Before, a nonzero slice gap could be counted
+twice; reconvert such data. See
+<a href="../getting-started/migrating.html#brkraw-061">Migrating</a>.</p>
+</div>
+<h2 id="orientation">Orientation<a class="headerlink" href="#orientation" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>-S</code>, <code>--space</code></td>
+<td>Affine space: <code>raw</code>, <code>scanner</code> or <code>subject_ras</code> (default).</td>
+</tr>
+<tr>
+<td><code>-T</code>, <code>--override-subject-type</code></td>
+<td>Subject type for the subject-view affine (<code>subject_ras</code> only).</td>
+</tr>
+<tr>
+<td><code>-P</code>, <code>--override-subject-pose</code></td>
+<td>Subject pose for the subject-view affine (<code>subject_ras</code> only).</td>
+</tr>
+</tbody>
+</table>
+<h2 id="data">Data<a class="headerlink" href="#data" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>-F</code>, <code>--flatten-fg</code></td>
+<td>Flatten frame axes into one 4th axis when the data has 5 or more axes.</td>
+</tr>
+<tr>
+<td><code>--axis</code></td>
+<td>Frame axis for <code>--frames</code>: a name shown by <code>brkraw info</code> under "Frame axes" (<code>echo</code>, <code>cycle</code>, …) or an axis number (3 or more). Can be left out when the data has one frame axis.</td>
+</tr>
+<tr>
+<td><code>--frames</code></td>
+<td>Frames to keep, numpy style: <code>2</code> (one frame, the axis is removed), <code>2,0</code> (a list, the axis is kept), <code>1:3</code> (a slice <code>start:stop[:step]</code>, the axis is kept).</td>
+</tr>
+<tr>
+<td><code>-I</code>, <code>--cycle-index</code>, <code>-N</code>, <code>--cycle-count</code></td>
+<td>Deprecated, removed in 0.7.0: a block of cycles on the last axis. Use <code>--axis cycle --frames START:STOP</code>; brkraw warns and shows the equivalent. Not together with <code>--axis</code> / <code>--frames</code>.</td>
+</tr>
+</tbody>
+</table>
+<div class="highlight"><pre><span></span><code>brkraw<span class="w"> </span>convert<span class="w"> </span>/path/to/study<span class="w"> </span>-s<span class="w"> </span><span class="m">5</span><span class="w"> </span>-o<span class="w"> </span>rest.nii.gz<span class="w"> </span>--axis<span class="w"> </span>cycle<span class="w"> </span>--frames<span class="w"> </span><span class="m">5</span>:<span class="w">   </span><span class="c1"># drop 5 dummy volumes</span>
+brkraw<span class="w"> </span>convert<span class="w"> </span>/path/to/study<span class="w"> </span>-s<span class="w"> </span><span class="m">8</span><span class="w"> </span>-o<span class="w"> </span>echo1.nii.gz<span class="w"> </span>--axis<span class="w"> </span><span class="nb">echo</span><span class="w"> </span>--frames<span class="w"> </span><span class="m">0</span>
 </code></pre></div>
-<p>Notes:</p>
+<p>Frame axis names follow the ParaVision frame groups (<code>FG_ECHO</code> → <code>echo</code>,
+<code>FG_CYCLE</code> → <code>cycle</code> …); the table is in
+<a href="../extensions/context-map.html#frame-axis-names">Context maps</a>. Slice packs are
+split first, then frames are selected in each pack.</p>
+<h3 id="intensity-scaling">Intensity scaling<a class="headerlink" href="#intensity-scaling" title="Permanent link">&para;</a></h3>
+<p>brkraw applies the ParaVision slope and offset (<code>VisuCoreDataSlope</code>,
+<code>VisuCoreDataOffs</code>); slope and offset are handled separately.</p>
 <ul>
-<li>When <code>--scan-id</code> is omitted (convert all scans), <code>--output</code> must be a directory.</li>
-<li>If <code>--output</code> is a file path, <code>--prefix</code> cannot be used.</li>
-<li>Output directories are created automatically.</li>
+<li>When all values are exactly the same, the value goes into the NIfTI header
+  and the data keeps its stored integer type.</li>
+<li>When the values differ per slice pack or per frame, brkraw applies each
+  value to its own frames and writes floating-point data (larger files).</li>
+<li>The number of values is compared first with the number of slice packs,
+  then with the frame axes multiplied from the last one (one value per frame
+  when it matches all of them). When nothing matches, brkraw warns and writes
+  the data without scaling.</li>
+<li>brkraw also warns when the frames of one slice pack do not share one
+  orientation, or when a slope or offset is stored with more than one
+  dimension that does not match the frame axes.</li>
 </ul>
-<h3 id="-prefix">--prefix<a class="headerlink" href="#-prefix" title="Permanent link">&para;</a></h3>
-<p>Override the base output name using a template.</p>
-<p>The template supports <code>{Key}</code> tags from layout info (and can include <code>/</code> to build subfolders).</p>
-<div class="highlight"><pre><span></span><code>brkraw<span class="w"> </span>convert<span class="w"> </span>/path/to/study<span class="w"> </span>--scan-id<span class="w"> </span><span class="m">3</span><span class="w"> </span>--prefix<span class="w"> </span><span class="s2">&quot;{Protocol}_{ScanID}&quot;</span>
-</code></pre></div>
-<h3 id="name-de-duplication">Name de-duplication<a class="headerlink" href="#name-de-duplication" title="Permanent link">&para;</a></h3>
-<p>BrkRaw avoids overwriting existing outputs.</p>
-<ul>
-<li>If your layout or <code>--prefix</code> contains <code>{Counter}</code>, it will try <code>Counter=1..</code> until names are unique.</li>
-<li>If you do not use <code>{Counter}</code>, BrkRaw appends <code>_&lt;N&gt;</code> (for example <code>_2</code>, <code>_3</code>, ...) when needed.</li>
-</ul>
-<p>BrkRaw also sanitizes invalid characters in rendered names.</p>
-<h3 id="-no-compress">--no-compress<a class="headerlink" href="#-no-compress" title="Permanent link">&para;</a></h3>
-<p>Write <code>.nii</code> instead of <code>.nii.gz</code> (default: compressed).</p>
-<div class="highlight"><pre><span></span><code>brkraw<span class="w"> </span>convert<span class="w"> </span>/path/to/study<span class="w"> </span>--scan-id<span class="w"> </span><span class="m">3</span><span class="w"> </span>--no-compress
-</code></pre></div>
-<hr />
-<h2 id="sidecar-metadata">Sidecar metadata<a class="headerlink" href="#sidecar-metadata" title="Permanent link">&para;</a></h2>
-<h3 id="-sidecar">--sidecar<a class="headerlink" href="#-sidecar" title="Permanent link">&para;</a></h3>
-<p>Write a JSON sidecar next to each NIfTI output.</p>
-<div class="highlight"><pre><span></span><code>brkraw<span class="w"> </span>convert<span class="w"> </span>/path/to/study<span class="w"> </span>--scan-id<span class="w"> </span><span class="m">3</span><span class="w"> </span>--sidecar
-</code></pre></div>
-<h3 id="-no-convert">--no-convert<a class="headerlink" href="#-no-convert" title="Permanent link">&para;</a></h3>
-<p>Skip NIfTI conversion and only write sidecar metadata (requires <code>--sidecar</code>).</p>
-<div class="highlight"><pre><span></span><code>brkraw<span class="w"> </span>convert<span class="w"> </span>/path/to/study<span class="w"> </span>--scan-id<span class="w"> </span><span class="m">3</span><span class="w"> </span>--sidecar<span class="w"> </span>--no-convert
-</code></pre></div>
-<hr />
-<h2 id="context-maps">Context maps<a class="headerlink" href="#context-maps" title="Permanent link">&para;</a></h2>
-<h3 id="-context-map">--context-map<a class="headerlink" href="#-context-map" title="Permanent link">&para;</a></h3>
-<p>Apply a context map YAML for selection and mapping.</p>
-<div class="highlight"><pre><span></span><code>brkraw<span class="w"> </span>convert<span class="w"> </span>/path/to/study<span class="w"> </span>--scan-id<span class="w"> </span><span class="m">3</span><span class="w"> </span>--context-map<span class="w"> </span>map.yaml<span class="w"> </span>--sidecar
-</code></pre></div>
-<p>Notes:</p>
-<ul>
-<li>Context map selectors may skip specific scan/reco pairs.</li>
-<li>Context maps can influence layout metadata (layout template/entries and slicepack suffix) for that run.</li>
-</ul>
-<hr />
 <h2 id="hooks">Hooks<a class="headerlink" href="#hooks" title="Permanent link">&para;</a></h2>
-<h3 id="-hook-arg">--hook-arg<a class="headerlink" href="#-hook-arg" title="Permanent link">&para;</a></h3>
-<p>Pass a single hook argument (repeatable):</p>
-<div class="highlight"><pre><span></span><code>brkraw<span class="w"> </span>convert<span class="w"> </span>/path/to/study<span class="w"> </span>--scan-id<span class="w"> </span><span class="m">3</span><span class="w"> </span>--hook-arg<span class="w"> </span><span class="s2">&quot;&lt;hook-name&gt;:key=value&quot;</span>
-</code></pre></div>
-<p>Format:</p>
-<div class="highlight"><pre><span></span><code>HOOK:KEY=VALUE
-</code></pre></div>
-<p>Value coercion:</p>
-<ul>
-<li><code>true</code> / <code>false</code> are parsed as booleans.</li>
-<li>integers and floats are parsed when possible.</li>
-<li>otherwise values are treated as strings.</li>
-</ul>
-<h3 id="-hook-args-yaml">--hook-args-yaml<a class="headerlink" href="#-hook-args-yaml" title="Permanent link">&para;</a></h3>
-<p>Load hook arguments from a YAML file (repeatable). CLI <code>--hook-arg</code> values override YAML.</p>
-<div class="highlight"><pre><span></span><code>brkraw<span class="w"> </span>convert<span class="w"> </span>/path/to/study<span class="w"> </span>--scan-id<span class="w"> </span><span class="m">3</span><span class="w"> </span>--hook-args-yaml<span class="w"> </span>hook_args.yaml
-</code></pre></div>
-<p>Example YAML:</p>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>-H</code>, <code>--hook-arg</code></td>
+<td><code>HOOK:KEY=VALUE</code>, repeatable. <code>true</code>/<code>false</code>, integers and floats are converted; everything else is text.</td>
+</tr>
+<tr>
+<td><code>--hook-args-yaml</code></td>
+<td>YAML file with hook arguments (repeatable). <code>-H</code> values win.</td>
+</tr>
+</tbody>
+</table>
 <div class="highlight"><pre><span></span><code><span class="nt">hooks</span><span class="p">:</span>
 <span class="w">  </span><span class="nt">&lt;hook-name&gt;</span><span class="p">:</span>
 <span class="w">    </span><span class="nt">key</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">value</span>
 </code></pre></div>
-<p>Environment variables:</p>
-<ul>
-<li><code>BRKRAW_CONVERT_HOOK_ARGS_YAML</code> (comma-separated paths)</li>
-<li><code>BRKRAW_HOOK_ARGS_YAML</code> (comma-separated paths)</li>
-</ul>
-<hr />
-<h2 id="affines-units-and-headers">Affines, units, and headers<a class="headerlink" href="#affines-units-and-headers" title="Permanent link">&para;</a></h2>
-<h3 id="-space">--space<a class="headerlink" href="#-space" title="Permanent link">&para;</a></h3>
-<p>Select affine space:</p>
-<ul>
-<li><code>raw</code></li>
-<li><code>scanner</code></li>
-<li><code>subject_ras</code> (default)</li>
-</ul>
-<div class="highlight"><pre><span></span><code>brkraw<span class="w"> </span>convert<span class="w"> </span>/path/to/study<span class="w"> </span>--scan-id<span class="w"> </span><span class="m">3</span><span class="w"> </span>--space<span class="w"> </span>subject_ras
-</code></pre></div>
-<h3 id="-override-subject-type-override-subject-pose">--override-subject-type / --override-subject-pose<a class="headerlink" href="#-override-subject-type-override-subject-pose" title="Permanent link">&para;</a></h3>
-<p>Override subject metadata used for subject-view affines (<code>space=subject_ras</code> only).</p>
-<div class="highlight"><pre><span></span><code>brkraw<span class="w"> </span>convert<span class="w"> </span>/path/to/study<span class="w"> </span>--scan-id<span class="w"> </span><span class="m">3</span><span class="w"> </span>--override-subject-type<span class="w"> </span>Quadruped
-brkraw<span class="w"> </span>convert<span class="w"> </span>/path/to/study<span class="w"> </span>--scan-id<span class="w"> </span><span class="m">3</span><span class="w"> </span>--override-subject-pose<span class="w"> </span>Head_Supine
-</code></pre></div>
-<h3 id="-xyz-units-t-units">--xyz-units / --t-units<a class="headerlink" href="#-xyz-units-t-units" title="Permanent link">&para;</a></h3>
-<p>Set NIfTI header units (defaults: <code>mm</code>, <code>sec</code>).</p>
-<div class="highlight"><pre><span></span><code>brkraw<span class="w"> </span>convert<span class="w"> </span>/path/to/study<span class="w"> </span>--scan-id<span class="w"> </span><span class="m">3</span><span class="w"> </span>--xyz-units<span class="w"> </span>mm<span class="w"> </span>--t-units<span class="w"> </span>sec
-</code></pre></div>
-<h3 id="-header">--header<a class="headerlink" href="#-header" title="Permanent link">&para;</a></h3>
-<p>Provide a YAML file containing NIfTI header overrides.</p>
-<div class="highlight"><pre><span></span><code>brkraw<span class="w"> </span>convert<span class="w"> </span>/path/to/study<span class="w"> </span>--scan-id<span class="w"> </span><span class="m">3</span><span class="w"> </span>--header<span class="w"> </span>header.yaml
-</code></pre></div>
-<hr />
-<h2 id="multi-dimensional-data">Multi-dimensional data<a class="headerlink" href="#multi-dimensional-data" title="Permanent link">&para;</a></h2>
-<h3 id="-flatten-fg">--flatten-fg<a class="headerlink" href="#-flatten-fg" title="Permanent link">&para;</a></h3>
-<p>Flatten frame-group dimensions to 4D when data is 5D or higher.</p>
-<div class="highlight"><pre><span></span><code>brkraw<span class="w"> </span>convert<span class="w"> </span>/path/to/study<span class="w"> </span>--scan-id<span class="w"> </span><span class="m">3</span><span class="w"> </span>--flatten-fg
-</code></pre></div>
-<h3 id="-cycle-index-cycle-count">--cycle-index / --cycle-count<a class="headerlink" href="#-cycle-index-cycle-count" title="Permanent link">&para;</a></h3>
-<p>Read only a subset of cycles from multi-cycle data (last axis).</p>
-<div class="highlight"><pre><span></span><code>brkraw<span class="w"> </span>convert<span class="w"> </span>/path/to/study<span class="w"> </span>--scan-id<span class="w"> </span><span class="m">3</span><span class="w"> </span>--cycle-index<span class="w"> </span><span class="m">0</span><span class="w"> </span>--cycle-count<span class="w"> </span><span class="m">10</span>
-</code></pre></div>
-<p>If <code>--cycle-count</code> is set but <code>--cycle-index</code> is omitted, BrkRaw defaults <code>cycle-index</code> to <code>0</code>.</p>
-<hr />
-<h2 id="brkraw-convert-batch">brkraw convert-batch<a class="headerlink" href="#brkraw-convert-batch" title="Permanent link">&para;</a></h2>
-<p>Convert all datasets under a root folder.</p>
-<div class="highlight"><pre><span></span><code>brkraw<span class="w"> </span>convert-batch<span class="w"> </span>/path/to/datasets<span class="w"> </span>-o<span class="w"> </span>out/
-</code></pre></div>
-<p>Dataset discovery:</p>
-<ul>
-<li>subdirectories under the root folder</li>
-<li>zip files directly under the root folder</li>
-</ul>
-<p>Notes:</p>
-<ul>
-<li><code>--output</code> must be a directory for <code>convert-batch</code>.</li>
-<li>failures in one dataset do not stop the whole batch, but a full run with zero successes is treated as an error.</li>
-</ul>
-<hr />
+<p>A hook may stop a scan before it starts because it would need more memory than
+its limit (for example SORDINO, <code>max_memory_gb</code>). In a terminal, <code>convert</code> then
+shows the reason and asks <code>Proceed anyway with max_memory_gb=... for scan N? [y/N]</code>;
+<code>y</code> converts that scan once more with the proposed value. Without a terminal
+the scan fails with the message, as any other conversion error; give the value
+with <code>-H sordino:max_memory_gb=...</code> to run it.</p>
+<h2 id="nifti-header">NIfTI header<a class="headerlink" href="#nifti-header" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>--xyz-units</code></td>
+<td>Spatial units in the header (default <code>mm</code>).</td>
+</tr>
+<tr>
+<td><code>--t-units</code></td>
+<td>Time units in the header (default <code>sec</code>).</td>
+</tr>
+<tr>
+<td><code>--header</code></td>
+<td>YAML file with header values to set.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="config-folder">Config folder<a class="headerlink" href="#config-folder" title="Permanent link">&para;</a></h2>
+<p><code>--root DIR</code> uses another config folder (default: <code>BRKRAW_CONFIG_HOME</code>, else
+<code>~/.brkraw</code>).</p>
 <h2 id="environment-defaults">Environment defaults<a class="headerlink" href="#environment-defaults" title="Permanent link">&para;</a></h2>
-<p>Many flags can be provided through environment variables (commonly set via <code>brkraw session set</code>).</p>
-<p>Common ones:</p>
-<ul>
-<li><code>BRKRAW_PATH</code></li>
-<li><code>BRKRAW_SCAN_ID</code></li>
-<li><code>BRKRAW_RECO_ID</code></li>
-<li><code>BRKRAW_CONVERT_OUTPUT</code></li>
-<li><code>BRKRAW_CONVERT_PREFIX</code></li>
-<li><code>BRKRAW_CONVERT_SIDECAR</code></li>
-<li><code>BRKRAW_CONVERT_CONTEXT_MAP</code></li>
-<li><code>BRKRAW_CONVERT_SPACE</code></li>
-<li><code>BRKRAW_CONVERT_COMPRESS</code></li>
-<li><code>BRKRAW_CONVERT_FLATTEN_FG</code></li>
-<li><code>BRKRAW_CONVERT_CYCLE_INDEX</code></li>
-<li><code>BRKRAW_CONVERT_CYCLE_COUNT</code></li>
-<li><code>BRKRAW_CONVERT_OVERRIDE_SUBJECT_TYPE</code></li>
-<li><code>BRKRAW_CONVERT_OVERRIDE_SUBJECT_POSE</code></li>
-<li><code>BRKRAW_CONVERT_XYZ_UNITS</code></li>
-<li><code>BRKRAW_CONVERT_T_UNITS</code></li>
-<li><code>BRKRAW_CONVERT_HEADER</code></li>
-</ul>
+<p>Options can also come from environment variables, usually set with
+<code>brkraw session set</code>: <code>BRKRAW_PATH</code>, <code>BRKRAW_SCAN_ID</code>, <code>BRKRAW_RECO_ID</code>,
+<code>BRKRAW_CONVERT_SCAN_ID</code>, <code>BRKRAW_CONVERT_RECO_ID</code> (read when the plain names are not set),
+<code>BRKRAW_CONVERT_OUTPUT</code>, <code>BRKRAW_CONVERT_PREFIX</code>, <code>BRKRAW_CONVERT_SIDECAR</code>,
+<code>BRKRAW_CONVERT_SPACE</code>, <code>BRKRAW_CONVERT_COMPRESS</code>, <code>BRKRAW_CONVERT_FLATTEN_FG</code>,
+<code>BRKRAW_CONVERT_OVERRIDE_SUBJECT_TYPE</code>, <code>BRKRAW_CONVERT_OVERRIDE_SUBJECT_POSE</code>,
+<code>BRKRAW_CONVERT_XYZ_UNITS</code>, <code>BRKRAW_CONVERT_T_UNITS</code>, <code>BRKRAW_CONVERT_HEADER</code>,
+<code>BRKRAW_CONVERT_HOOK_ARGS_YAML</code>, <code>BRKRAW_HOOK_ARGS_YAML</code>.
+<code>BRKRAW_CONVERT_CYCLE_INDEX</code> / <code>BRKRAW_CONVERT_CYCLE_COUNT</code> are read like the
+deprecated options. <code>BRKRAW_CONVERT_CONTEXT_MAP</code> is no longer read (0.6.0).</p>
 
 
 
@@ -2850,10 +2701,10 @@ brkraw<span class="w"> </span>convert<span class="w"> </span>/path/to/study<span
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.top", "navigation.sections", "navigation.instant", "navigation.instant.prefetch", "search.highlight", "search.share"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.top", "navigation.sections", "navigation.instant", "navigation.instant.prefetch", "search.highlight", "search.share"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
   </body>

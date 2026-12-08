@@ -23,18 +23,18 @@
       
       
       <link rel="icon" href="../assets/favicon.ico">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.1">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
-        <title>BIDS integration - A Modular Toolkit for Bruker MRI raw-data handling.</title>
+        <title>BIDS integration - BrkRaw 0.6</title>
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -74,7 +74,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#bids-integration-current-guidance" class="md-skip">
+        <a href="#bids-integration" class="md-skip">
           Skip to content
         </a>
       
@@ -88,7 +88,7 @@
 
 <header class="md-header" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="Header">
-    <a href="../index.html" title="A Modular Toolkit for Bruker MRI raw-data handling." class="md-header__button md-logo" aria-label="A Modular Toolkit for Bruker MRI raw-data handling." data-md-component="logo">
+    <a href="../index.html" title="BrkRaw 0.6" class="md-header__button md-logo" aria-label="BrkRaw 0.6" data-md-component="logo">
       
   <img src="../assets/brkraw-logo.svg" alt="logo">
 
@@ -101,7 +101,7 @@
       <div class="md-header__ellipsis">
         <div class="md-header__topic">
           <span class="md-ellipsis">
-            A Modular Toolkit for Bruker MRI raw-data handling.
+            BrkRaw 0.6
           </span>
         </div>
         <div class="md-header__topic" data-md-component="header-topic">
@@ -236,7 +236,7 @@
           
   
   
-  Getting Started
+  Getting started
 
         </a>
       </li>
@@ -256,7 +256,7 @@
           
   
   
-  CLI Reference
+  CLI reference
 
         </a>
       </li>
@@ -276,7 +276,7 @@
           
   
   
-  API Reference
+  API reference
 
         </a>
       </li>
@@ -316,7 +316,7 @@
           
   
   
-  Developer Guide
+  Developer guide
 
         </a>
       </li>
@@ -346,12 +346,12 @@
 
 <nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href="../index.html" title="A Modular Toolkit for Bruker MRI raw-data handling." class="md-nav__button md-logo" aria-label="A Modular Toolkit for Bruker MRI raw-data handling." data-md-component="logo">
+    <a href="../index.html" title="BrkRaw 0.6" class="md-nav__button md-logo" aria-label="BrkRaw 0.6" data-md-component="logo">
       
   <img src="../assets/brkraw-logo.svg" alt="logo">
 
     </a>
-    A Modular Toolkit for Bruker MRI raw-data handling.
+    BrkRaw 0.6
   </label>
   
     <div class="md-nav__source">
@@ -430,7 +430,7 @@
   <span class="md-ellipsis">
     
   
-    Getting Started
+    Getting started
   
 
     
@@ -446,7 +446,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Getting Started
+    Getting started
   
 
           </label>
@@ -494,7 +494,7 @@
   <span class="md-ellipsis">
     
   
-    Command Line Interface
+    Command line
   
 
     
@@ -550,7 +550,7 @@
   <span class="md-ellipsis">
     
   
-    Graphical User Interface
+    Graphical user interface
   
 
     
@@ -631,10 +631,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#practical-guidance-recommended-usage" class="md-nav__link">
+  <a href="#example" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Practical guidance (recommended usage)
+        Example
       
     </span>
   </a>
@@ -642,10 +642,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#bids-like-layout-example-informal" class="md-nav__link">
+  <a href="#typical-choices" class="md-nav__link">
     <span class="md-ellipsis">
       
-        BIDS-like layout example (informal)
+        Typical choices
       
     </span>
   </a>
@@ -653,10 +653,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#metadata-specs-and-current-defaults" class="md-nav__link">
+  <a href="#sidecar-metadata" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Metadata specs and current defaults
+        Sidecar metadata
       
     </span>
   </a>
@@ -664,21 +664,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#future-direction-brkraw-bids" class="md-nav__link">
+  <a href="#related-documents" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Future direction: brkraw-bids
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#references" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        References
+        Related documents
       
     </span>
   </a>
@@ -708,7 +697,35 @@
   <span class="md-ellipsis">
     
   
-    User Configuration
+    User configuration
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="migrating.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Migrating to 0.6
   
 
     
@@ -759,7 +776,7 @@
   <span class="md-ellipsis">
     
   
-    CLI Reference
+    CLI reference
   
 
     
@@ -775,7 +792,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    CLI Reference
+    CLI reference
   
 
           </label>
@@ -795,7 +812,7 @@
   <span class="md-ellipsis">
     
   
-    overview
+    Overview
   
 
     
@@ -815,43 +832,31 @@
   
   
   
-    <li class="md-nav__item">
-      <a href="../cli/init.html" class="md-nav__link">
+    
+    
+    
+    
+      
+      
         
-  
-  
-  <span class="md-ellipsis">
+      
     
-  
-    init
-  
-
     
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
             
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../cli/session.html" class="md-nav__link">
-        
   
   
   <span class="md-ellipsis">
     
   
-    session
+    Data
   
 
     
@@ -859,11 +864,19 @@
   
   
 
-      </a>
-    </li>
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Data
   
 
-              
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
             
               
                 
@@ -977,6 +990,66 @@
 
               
             
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Workspace
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Workspace
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
               
                 
   
@@ -984,14 +1057,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../cli/cache.html" class="md-nav__link">
+      <a href="../cli/init.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    cache
+    init
   
 
     
@@ -1032,6 +1105,122 @@
   
 
               
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cli/cache.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    cache
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cli/session.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    session
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_4" id="__nav_3_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Extensions
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Extensions
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
             
               
                 
@@ -1095,6 +1284,14 @@
     </li>
   
 
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
     
       
       
@@ -1126,7 +1323,7 @@
   <span class="md-ellipsis">
     
   
-    API Reference
+    API reference
   
 
     
@@ -1142,7 +1339,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    API Reference
+    API reference
   
 
           </label>
@@ -1162,7 +1359,7 @@
   <span class="md-ellipsis">
     
   
-    overview
+    Overview
   
 
     
@@ -1190,7 +1387,7 @@
   <span class="md-ellipsis">
     
   
-    data access
+    Data access
   
 
     
@@ -1218,7 +1415,7 @@
   <span class="md-ellipsis">
     
   
-    info and params
+    Info and params
   
 
     
@@ -1246,7 +1443,7 @@
   <span class="md-ellipsis">
     
   
-    convert
+    Convert
   
 
     
@@ -1274,7 +1471,7 @@
   <span class="md-ellipsis">
     
   
-    prune
+    Prune
   
 
     
@@ -1302,7 +1499,7 @@
   <span class="md-ellipsis">
     
   
-    layout
+    Layout
   
 
     
@@ -1330,7 +1527,7 @@
   <span class="md-ellipsis">
     
   
-    addon
+    Addon
   
 
     
@@ -1358,7 +1555,7 @@
   <span class="md-ellipsis">
     
   
-    hook
+    Hook
   
 
     
@@ -1494,34 +1691,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../extensions/cli-extensions.html" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    CLI plugins (overview)
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../extensions/rules.html" class="md-nav__link">
         
   
@@ -1558,6 +1727,34 @@
     
   
     Specs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../extensions/pruner-specs.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pruner specs
   
 
     
@@ -1627,34 +1824,6 @@
 
               
             
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../extensions/hook-packages.html" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Hook packages (overview)
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
           </ul>
         </nav>
       
@@ -1692,7 +1861,7 @@
   <span class="md-ellipsis">
     
   
-    Developer Guide
+    Developer guide
   
 
     
@@ -1708,7 +1877,7 @@
             <span class="md-nav__icon md-icon"></span>
             
   
-    Developer Guide
+    Developer guide
   
 
           </label>
@@ -1840,7 +2009,7 @@
   <span class="md-ellipsis">
     
   
-    Roadmap
+    Integration test plan (proposal)
   
 
     
@@ -1869,6 +2038,34 @@
     
   
     Documentation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../dev/releasing.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Releasing
   
 
     
@@ -1944,10 +2141,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#practical-guidance-recommended-usage" class="md-nav__link">
+  <a href="#example" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Practical guidance (recommended usage)
+        Example
       
     </span>
   </a>
@@ -1955,10 +2152,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#bids-like-layout-example-informal" class="md-nav__link">
+  <a href="#typical-choices" class="md-nav__link">
     <span class="md-ellipsis">
       
-        BIDS-like layout example (informal)
+        Typical choices
       
     </span>
   </a>
@@ -1966,10 +2163,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#metadata-specs-and-current-defaults" class="md-nav__link">
+  <a href="#sidecar-metadata" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Metadata specs and current defaults
+        Sidecar metadata
       
     </span>
   </a>
@@ -1977,21 +2174,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#future-direction-brkraw-bids" class="md-nav__link">
+  <a href="#related-documents" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Future direction: brkraw-bids
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#references" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        References
+        Related documents
       
     </span>
   </a>
@@ -2018,103 +2204,132 @@
   
 
 
-<h1 id="bids-integration-current-guidance">BIDS integration (current guidance)<a class="headerlink" href="#bids-integration-current-guidance" title="Permanent link">&para;</a></h1>
-<p>Earlier versions of BrkRaw provided more direct support for BIDS-style workflows,<br />
-and these features were actively used by many users. However, as the BIDS<br />
-specification has rapidly expanded and evolved, maintaining a fully compliant<br />
-BIDS implementation directly within the BrkRaw core became increasingly difficult.</p>
-<p>As a result, BrkRaw has shifted toward an extensible, framework-based design,<br />
-rather than hard-coding BIDS logic into the core.</p>
-<p>In the current architecture, BIDS-related behavior is conceptually expressed<br />
-through a layered workflow:</p>
+<h1 id="bids-integration">BIDS integration<a class="headerlink" href="#bids-integration" title="Permanent link">&para;</a></h1>
+<p>brkraw can write a BIDS-style folder tree directly from a ParaVision study:
+you put a context map next to the dataset, and <code>brkraw convert</code> names every
+output from it. The context map holds your project's choices (subject and
+session labels, which method is <code>anat</code> or <code>func</code>, run numbers, how to split a
+field map); brkraw does not guess them.</p>
+<div class="admonition note">
+<p class="admonition-title">Changed in 0.6.0</p>
+<p>BIDS output through context maps is new in 0.6.0 (context map format v3).
+The 0.5.x guidance on this page ("not for general users yet") no longer
+applies. See <a href="migrating.html">Migrating to 0.6</a>.</p>
+</div>
+<p>What brkraw does and does not do:</p>
 <ul>
-<li><strong>Rules</strong> select modality-specific logic, metadata specs, and hooks.  </li>
-<li><strong>Specs</strong> map Bruker ParaVision parameters into normalized metadata fields.  </li>
-<li><strong>Context maps</strong> normalize subject, session, and scan-level identifiers at runtime.  </li>
-<li><strong>Output layouts</strong> render structured file paths and filenames.</li>
+<li>It writes the paths and file names you define, NIfTI files, and JSON
+  sidecars (<code>-c</code>) from the metadata spec plus the fields your context map adds.</li>
+<li>It does not validate the result against the BIDS specification and does
+  not write <code>dataset_description.json</code>, <code>participants.tsv</code> or events files.
+  Run the <a href="https://bids-standard.github.io/bids-validator/">BIDS validator</a>
+  on the result.</li>
 </ul>
-<p>This rule–spec–context–layout workflow forms the architectural foundation for<br />
-future BIDS-oriented extensions.</p>
-<hr />
-<h2 id="practical-guidance-recommended-usage">Practical guidance (recommended usage)<a class="headerlink" href="#practical-guidance-recommended-usage" title="Permanent link">&para;</a></h2>
-<p>While the framework above is flexible, it is <strong>not intended for general users</strong><br />
-to construct fully BIDS-compliant datasets at this stage. In addition, parts of<br />
-the BrkRaw core - particularly <strong>context mapping</strong> and <strong>output layout handling</strong><br />
-- may continue to evolve.</p>
-<p>For now, BIDS-related usage of BrkRaw is recommended in the following, limited scope:</p>
-<ul>
-<li>Generating metadata sidecars via <strong>metadata specs</strong>  </li>
-<li>Producing <strong>BIDS-like directory structures</strong> using output layout templates</li>
-</ul>
-<p>These outputs are suitable for inspection, preparation, or downstream processing,<br />
-but <strong>should not be considered strictly BIDS-compliant datasets</strong>.</p>
-<hr />
-<h2 id="bids-like-layout-example-informal">BIDS-like layout example (informal)<a class="headerlink" href="#bids-like-layout-example-informal" title="Permanent link">&para;</a></h2>
-<p>You can approximate a BIDS-like directory structure using output layout<br />
-configuration. This is useful for inspection or early-stage preparation,<br />
-but it does not replace a full BIDS implementation.</p>
-<p>Example layout configuration:</p>
-<div class="highlight"><pre><span></span><code><span class="nt">output</span><span class="p">:</span>
-<span class="w">  </span><span class="nt">layout_entries</span><span class="p">:</span>
-<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">key</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Subject.ID</span>
-<span class="w">      </span><span class="nt">entry</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">sub</span>
-<span class="w">      </span><span class="nt">sep</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;/&quot;</span>
-<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">key</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Session.ID</span>
-<span class="w">      </span><span class="nt">entry</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ses</span>
-<span class="w">      </span><span class="nt">sep</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;/&quot;</span>
-<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">key</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Subject.ID</span>
-<span class="w">      </span><span class="nt">entry</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">sub</span>
-<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">key</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Session.ID</span>
-<span class="w">      </span><span class="nt">entry</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ses</span>
-<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">key</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Modality</span>
-<span class="w">      </span><span class="nt">hide</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
-<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="nt">key</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ScanID</span>
-<span class="w">      </span><span class="nt">entry</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">scan</span>
+<h2 id="example">Example<a class="headerlink" href="#example" title="Permanent link">&para;</a></h2>
+<p>A study folder <code>20240101_mouse01</code> with a RARE scan (3), two resting-state EPI
+runs (5 and 6) and a field map with two echoes (8). Save this as
+<code>20240101_mouse01.yaml</code> next to the study folder:</p>
+<!-- example: bids-context-map -->
+<div class="highlight"><pre><span></span><code><span class="nt">__meta__</span><span class="p">:</span>
+<span class="w">  </span><span class="nt">category</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">context_map</span>
+<span class="w">  </span><span class="nt">layout_template</span><span class="p">:</span><span class="w"> </span><span class="s">"sub-{bids.sub}/ses-{bids.ses}/{bids.datatype}/sub-{bids.sub}_ses-{bids.ses}[_task-{bids.task}][_run-{bids.run}]_{bids.suffix}"</span>
+
+<span class="nt">bids</span><span class="p">:</span>
+<span class="w">  </span><span class="nt">sub</span><span class="p">:</span><span class="w"> </span><span class="s">"01"</span>
+<span class="w">  </span><span class="nt">ses</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">baseline</span>
+<span class="w">  </span><span class="nt">datatype</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">from</span><span class="p">:</span><span class="w"> </span><span class="nv">MethodBase</span><span class="p p-Indicator">,</span><span class="nt"> map</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">EPI</span><span class="p">:</span><span class="w"> </span><span class="nv">func</span><span class="p p-Indicator">,</span><span class="nt"> RARE</span><span class="p">:</span><span class="w"> </span><span class="nv">anat</span><span class="p p-Indicator">,</span><span class="nt"> FieldMap</span><span class="p">:</span><span class="w"> </span><span class="nv">fmap</span><span class="p p-Indicator">}}</span>
+<span class="w">  </span><span class="nt">suffix</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">from</span><span class="p">:</span><span class="w"> </span><span class="nv">MethodBase</span><span class="p p-Indicator">,</span><span class="nt"> map</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">EPI</span><span class="p">:</span><span class="w"> </span><span class="nv">bold</span><span class="p p-Indicator">,</span><span class="nt"> RARE</span><span class="p">:</span><span class="w"> </span><span class="nv">T2w</span><span class="p p-Indicator">,</span><span class="nt"> FieldMap</span><span class="p">:</span><span class="w"> </span><span class="nv">fieldmap</span><span class="p p-Indicator">}}</span>
+<span class="w">  </span><span class="nt">task</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">when</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">MethodBase</span><span class="p">:</span><span class="w"> </span><span class="nv">EPI</span><span class="p p-Indicator">},</span><span class="nt"> value</span><span class="p">:</span><span class="w"> </span><span class="nv">rest</span><span class="p p-Indicator">}</span>
+<span class="w">  </span><span class="nt">run</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">when</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">ScanID</span><span class="p">:</span><span class="w"> </span><span class="nv">5</span><span class="p p-Indicator">},</span><span class="nt"> value</span><span class="p">:</span><span class="w"> </span><span class="nv">1</span><span class="p p-Indicator">}</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">when</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">ScanID</span><span class="p">:</span><span class="w"> </span><span class="nv">6</span><span class="p p-Indicator">},</span><span class="nt"> value</span><span class="p">:</span><span class="w"> </span><span class="nv">2</span><span class="p p-Indicator">}</span>
+
+<span class="nt">convert</span><span class="p">:</span>
+<span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">when</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">MethodBase</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">in</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">[</span><span class="nv">Localizer</span><span class="p p-Indicator">,</span><span class="w"> </span><span class="nv">TriPilot</span><span class="p p-Indicator">]}},</span><span class="nt"> value</span><span class="p">:</span><span class="w"> </span><span class="nv">false</span><span class="p p-Indicator">}</span>
+
+<span class="nt">split</span><span class="p">:</span>
+<span class="w">  </span><span class="nt">when</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">MethodBase</span><span class="p">:</span><span class="w"> </span><span class="nv">FieldMap</span><span class="p p-Indicator">}</span>
+<span class="w">  </span><span class="nt">value</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">axis</span><span class="p">:</span><span class="w"> </span><span class="nv">echo</span><span class="p p-Indicator">,</span><span class="nt"> frames</span><span class="p">:</span><span class="w"> </span><span class="nv">0</span><span class="p p-Indicator">,</span><span class="nt"> bids</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">suffix</span><span class="p">:</span><span class="w"> </span><span class="nv">magnitude1</span><span class="p p-Indicator">}}</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">axis</span><span class="p">:</span><span class="w"> </span><span class="nv">echo</span><span class="p p-Indicator">,</span><span class="nt"> frames</span><span class="p">:</span><span class="w"> </span><span class="nv">1</span><span class="p p-Indicator">,</span><span class="nt"> bids</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">suffix</span><span class="p">:</span><span class="w"> </span><span class="nv">phasediff</span><span class="p p-Indicator">},</span><span class="nt"> sidecar</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">EchoNumber</span><span class="p">:</span><span class="w"> </span><span class="nv">2</span><span class="p p-Indicator">}}</span>
+
+<span class="nt">sidecar</span><span class="p">:</span>
+<span class="w">  </span><span class="nt">TaskName</span><span class="p">:</span><span class="w"> </span><span class="p p-Indicator">{</span><span class="nt">from</span><span class="p">:</span><span class="w"> </span><span class="nv">bids.task</span><span class="p p-Indicator">}</span>
 </code></pre></div>
-<p>This configuration produces paths such as:</p>
-<div class="highlight"><pre><span></span><code>sub-01/ses-1/sub-01_ses-1_anat_scan-3.nii.gz
+<p>Then convert:</p>
+<div class="highlight"><pre><span></span><code>brkraw<span class="w"> </span>convert<span class="w"> </span>/path/to/20240101_mouse01<span class="w"> </span>-o<span class="w"> </span>/path/to/bids<span class="w"> </span>-c
 </code></pre></div>
-<p>Important notes:</p>
-<ul>
-<li>This layout is <strong>not BIDS-compliant by itself</strong>.  </li>
-<li>Scan-ID-based naming is often insufficient for BIDS.  </li>
-<li>Correct BIDS organization requires modality-aware and project-specific mapping.</li>
-</ul>
-<hr />
-<h2 id="metadata-specs-and-current-defaults">Metadata specs and current defaults<a class="headerlink" href="#metadata-specs-and-current-defaults" title="Permanent link">&para;</a></h2>
-<p>The metadata specs installed via <code>brkraw init</code> are <strong>not a frozen BIDS standard</strong>.<br />
-Because the official BIDS specification continues to evolve, BrkRaw does not<br />
-attempt to track all BIDS updates directly within the core package.</p>
-<p>Instead, future BIDS-aligned metadata specs are expected to be provided through:</p>
-<ul>
-<li>Dedicated extension packages  </li>
-<li>Modality-specific hooks</li>
-</ul>
-<p>At present, the default metadata specs distributed with BrkRaw generate sidecar<br />
-metadata based on the <strong>DICOM metadata definitions provided in the Bruker<br />
-ParaVision manual</strong>, rather than the full BIDS specification.</p>
-<hr />
-<h2 id="future-direction-brkraw-bids">Future direction: brkraw-bids<a class="headerlink" href="#future-direction-brkraw-bids" title="Permanent link">&para;</a></h2>
-<p>BrkRaw intentionally avoids embedding BIDS logic directly into the core.</p>
-<p>More advanced and BIDS-specific tasks - such as:</p>
-<ul>
-<li>Modality-aware naming and entity resolution  </li>
-<li>Scan-level to BIDS-entity mapping  </li>
-<li>Project- or study-specific conventions  </li>
-<li>Dataset-wide validation and restructuring</li>
-</ul>
-<p>are planned to be handled by a dedicated tool:</p>
-<div class="highlight"><pre><span></span><code>brkraw-bids
+<p>Result (NIfTI files; each has a <code>.json</code> sidecar next to it):</p>
+<!-- example: bids-paths -->
+<div class="highlight"><pre><span></span><code>sub-01/ses-baseline/anat/sub-01_ses-baseline_T2w.nii.gz
+sub-01/ses-baseline/fmap/sub-01_ses-baseline_magnitude1.nii.gz
+sub-01/ses-baseline/fmap/sub-01_ses-baseline_phasediff.nii.gz
+sub-01/ses-baseline/func/sub-01_ses-baseline_task-rest_run-1_bold.nii.gz
+sub-01/ses-baseline/func/sub-01_ses-baseline_task-rest_run-2_bold.nii.gz
 </code></pre></div>
-<p>This separation keeps BrkRaw focused on reliable data access, metadata normalization,<br />
-and extensible conversion, while allowing BIDS-specific logic to evolve independently.</p>
-<hr />
-<h2 id="references">References<a class="headerlink" href="#references" title="Permanent link">&para;</a></h2>
+<p>This example is checked by brkraw's test suite on a synthetic study.</p>
+<p>How it works:</p>
 <ul>
-<li>Rules for modality-specific selection: <a href="../extensions/rules.html">Rule syntax</a>  </li>
-<li>Specs for <code>info_spec</code> and <code>metadata_spec</code>: <a href="../extensions/specs.html">Spec syntax</a>  </li>
-<li>Context maps for runtime remapping: <a href="../extensions/context-map.html">Context map syntax</a>  </li>
-<li>Layout rules for directory structure and naming: <a href="../extensions/layout.html">Layout and naming</a></li>
+<li><code>MethodBase</code> is the method name without the vendor prefix: the scan's
+  <code>Method</code> is <code>Bruker:EPI</code>, its <code>MethodBase</code> is <code>EPI</code>. Use <code>brkraw info</code> to
+  see the values of your data.</li>
+<li><code>[_task-{bids.task}]</code> and <code>[_run-{bids.run}]</code> disappear for scans where
+  the value is empty (the RARE and the field map scans).</li>
+<li>The field map scan is split on its echo axis into two outputs; each part
+  sets its own <code>suffix</code>, and the second part adds <code>EchoNumber</code> to its sidecar.</li>
+<li><code>TaskName</code> is added to the sidecar of the EPI scans only (it is empty for
+  the others, so no field is added).</li>
+<li>If two scans end up with the same path, nothing is written and brkraw names
+  the scans (add a <code>run</code> value, or <code>on_collision: suffix</code>).</li>
+</ul>
+<h2 id="typical-choices">Typical choices<a class="headerlink" href="#typical-choices" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Need</th>
+<th>Context map</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Subject label from the dataset</td>
+<td><code>sub: {from: Subject.ID}</code></td>
+</tr>
+<tr>
+<td>Session from the study</td>
+<td><code>ses: {from: Session.ID}</code> (the study ID unless the data gives a session)</td>
+</tr>
+<tr>
+<td>Skip localizers</td>
+<td><code>convert: [{when: {MethodBase: {in: [Localizer, TriPilot]}}, value: false}]</code></td>
+</tr>
+<tr>
+<td>Drop dummy volumes</td>
+<td><code>split: {when: {MethodBase: EPI}, value: [{axis: cycle, frames: "5:"}]}</code></td>
+</tr>
+<tr>
+<td>One file per slice pack</td>
+<td>add <code>[_sp{utils.slicepack}]</code> or <code>[_acq-sp{utils.slicepack}]</code> to the template</td>
+</tr>
+<tr>
+<td>Same settings for many datasets</td>
+<td>a base map shared with <code>include</code> (see <a href="../extensions/context-map.html#sharing-a-base-map-include">Context maps</a>)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="sidecar-metadata">Sidecar metadata<a class="headerlink" href="#sidecar-metadata" title="Permanent link">&para;</a></h2>
+<p>The metadata spec installed with <code>brkraw init --install-default</code> writes
+sidecar fields from the DICOM metadata definitions in the ParaVision manual,
+not the full BIDS sidecar specification. Add or remove fields per project
+with the context map's <code>sidecar</code> section. Modality-specific BIDS metadata
+(for example diffusion or perfusion fields) is expected from extension
+packages and hooks.</p>
+<h2 id="related-documents">Related documents<a class="headerlink" href="#related-documents" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../extensions/context-map.html">Context maps</a>: full syntax</li>
+<li><a href="../cli/convert.html">convert</a>: options</li>
+<li><a href="../extensions/layout.html">Layout and naming</a>: the config layout, used when
+  there is no context map</li>
 </ul>
 
 
@@ -2171,10 +2386,10 @@ and extensible conversion, while allowing BIDS-specific logic to evolve independ
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.top", "navigation.sections", "navigation.instant", "navigation.instant.prefetch", "search.highlight", "search.share"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.top", "navigation.sections", "navigation.instant", "navigation.instant.prefetch", "search.highlight", "search.share"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
   </body>
