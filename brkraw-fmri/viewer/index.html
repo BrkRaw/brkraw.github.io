@@ -820,6 +820,10 @@
 <strong>fMRI</strong> tab for the loaded scan. The tab reads the whole 4D series of the raw scan shown in the viewer
 (not only NIfTI); events outside the run are refused with a clear message. Errors appear in the status
 line; the viewer keeps running.</p>
+<p><img alt="fMRI tab in the viewer window" src="../img/fmri-window.png" />
+<em>The fMRI tab in the viewer window.</em></p>
+<p>!!! note "Screenshots"
+    The screenshots on this page come from synthetic data, not from a real subject.</p>
 <h2 id="top-bar">Top bar</h2>
 <p>The tab row is pinned at the top of the tab. One row holds the TR (s) field with a <strong>Use</strong> button, the <strong>View</strong> selector (Raw, Preprocessed, Averaged;
 what is shown in the viewer) and the action buttons. The volume TR is
@@ -851,12 +855,16 @@ advances evenly through the whole pipeline.</p>
 action reads does not depend on the View selector. The GLM on Averaged data is set up automatically.</p>
 <p>When the scan changes, the layers and results of the previous scan are removed.</p>
 <h2 id="preprocess">Preprocess</h2>
+<p><img alt="Preprocess sub-tab" src="../img/fmri-preprocess.png" />
+<em>The Preprocess sub-tab with its step options.</em></p>
 <p>Works for task and resting-state data. Steps: discard volumes, motion correction (see
 <a href="../methods/#motion">Methods</a>), detrend, high-pass or band-pass filtering, nuisance regression and
 smoothing, and a final <strong>Normalise</strong> step (none, grand-mean, % signal change or z-score). Cutoffs are shown in Hz; a warning appears when a cutoff cycle clashes with the cycle of the
 task events. The result is selectable as <strong>Preprocessed</strong> in the View selector and as input data of the other actions.
 Motion corrected data is kept and cached, and motion parameter and FD plots are shown.</p>
 <h2 id="brain-mask">Brain mask</h2>
+<p><img alt="Brain mask sub-tab" src="../img/fmri-brain-mask.png" />
+<em>The Brain mask sub-tab with model, device and input choices.</em></p>
 <p>Computes a brain mask with the niseg Python API. The tab works only when niseg is installed in the same
 environment as the viewer; install niseg and its models there (models are looked up in <code>NISEG_HOME</code>, or
 <code>~/.niseg</code> when it is not set). Without niseg the tab is disabled and shows an install hint. Choose the
@@ -869,13 +877,19 @@ record and QC line states <code>resample=none</code> or <code>resample=nearest-t
 <p>The mask becomes a label layer, usable as <strong>Mask</strong> elsewhere, and a mask QC line reports the volume (mm3),
 the number of connected components and the fraction of the largest component.</p>
 <h2 id="paradigm">Paradigm</h2>
+<p><img alt="Paradigm sub-tab" src="../img/fmri-paradigm.png" />
+<em>The Paradigm sub-tab with the event table.</em></p>
 <p>The event table (<code>onset</code>, <code>duration</code>, <code>trial_type</code>). Add or remove rows, <strong>Generate blocks</strong> (first onset,
 on, off, repeats, condition; the default condition name is <code>event</code>), <strong>Load events.tsv</strong>, <strong>Save events.tsv</strong>.</p>
 <h2 id="average">Average</h2>
+<p><img alt="Average sub-tab" src="../img/fmri-average.png" />
+<em>The Average sub-tab with epoch window settings.</em></p>
 <p>Image-level epoch average: pre + onset + post seconds around each event, shown in the viewer as % change.
 The result is selectable as <strong>Averaged</strong> in the View selector, and can be used as input data of the GLM.
 The average image also shows its SEM, and plots show the SEM across events and event markers.</p>
 <h2 id="glm-model">GLM model</h2>
+<p><img alt="GLM model sub-tab" src="../img/fmri-glm-model.png" />
+<em>The GLM model sub-tab with HRF and contrast options.</em></p>
 <p>Shows its model and HRF. The HRF peak, undershoot and ratio are editable; the SPM canonical HRF has its
 own label, and a block (boxcar) option is available. Other options: drift cutoff, AR(1), display
 threshold and contrasts, one per line as <code>name: v1 v2 ...</code>; default contrasts are filled in from the
@@ -883,6 +897,8 @@ events. <strong>Run</strong> computes and saves all maps but adds only the chose
 mask are applied as NaN, so masked voxels are transparent. The time plot shows the data with the fitted
 model.</p>
 <h2 id="glm-results">GLM results</h2>
+<p><img alt="GLM results sub-tab" src="../img/fmri-glm-results.png" />
+<em>The GLM results sub-tab with maps and clusters.</em></p>
 <p>Maps and clusters of the last GLM run, in three sub-tabs: <strong>Display</strong>, <strong>Layers</strong> and <strong>Clusters</strong>.
 <strong>Apply</strong> applies the display threshold. The <strong>Maps</strong> table lists the maps; <strong>Show</strong> adds or removes the
 map's layer in the viewer. Every map kind is NaN outside the mask and below the threshold, so those voxels
@@ -895,12 +911,16 @@ default). With Auto on, choose <strong>Symmetric</strong> (-max..max of the abso
 percentile of the shown maps). Changing the colour map or the range updates the shown layers in place,
 without refitting. Colour maps come from the viewer; <strong>jet</strong> needs brkraw-viewer &gt;= 0.5.0.</p>
 <h2 id="resting-state">Resting state</h2>
+<p><img alt="Resting state sub-tab" src="../img/fmri-resting-state.png" />
+<em>The Resting state sub-tab with whole-brain maps and seed FC.</em></p>
 <p>The whole-brain maps come first (ALFF, fALFF, ReHo, FC strength), then the <strong>Seed FC</strong> section. An option
 restricts the calculation to the mask. <strong>Mask</strong>, <strong>Atlas (ROIs)</strong> and the seed are taken from the viewer's label
 layers. <strong>Calculate</strong> computes the first metric only.</p>
 <p>The results table has the columns <strong>Show</strong>, <strong>Map</strong>, <strong>Colour map</strong>, <strong>Min</strong>, <strong>Max</strong>, <strong>Auto</strong> and <strong>Sym</strong>.
 As in GLM results, <strong>Show</strong> adds or removes an "RS ..." layer for the map.</p>
 <h2 id="qc">QC</h2>
+<p><img alt="QC sub-tab" src="../img/fmri-qc.png" />
+<em>The QC sub-tab with FD, DVARS and tSNR summaries.</em></p>
 <p>FD radius, <strong>Run QC</strong> (FD and DVARS traces, spikes, summary) and <strong>Carpet</strong>. The temporal SNR (tSNR) is
 reported in a summary line and a histogram, and the QC maps table lists the tSNR, mean and SD maps; each
 can be shown as a "QC tSNR", "QC mean" or "QC SD" layer.
