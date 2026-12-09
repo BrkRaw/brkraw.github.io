@@ -1,0 +1,1110 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Functional MRI add-on for brkraw.">
+      
+      
+      
+      
+        <link rel="prev" href="..">
+      
+      
+        <link rel="next" href="../viewer/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Command line - brkraw-fmri</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#command-line" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="brkraw-fmri" class="md-header__button md-logo" aria-label="brkraw-fmri" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            brkraw-fmri
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Command line
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/BrkRaw/brkraw-fmri" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    BrkRaw/brkraw-fmri
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="brkraw-fmri" class="md-nav__button md-logo" aria-label="brkraw-fmri" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    brkraw-fmri
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/BrkRaw/brkraw-fmri" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    BrkRaw/brkraw-fmri
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Command line
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Command line
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#input" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Input
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#output-options-same-as-brkraw-convert" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Output options (same as brkraw convert)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Output options (same as brkraw convert)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#output-naming" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Output naming
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#output-folder-rule" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Output folder rule
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#sidecars" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sidecars
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#brkraw-fmri-glm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        brkraw fmri glm
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#brkraw-fmri-average" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        brkraw fmri average
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#brkraw-fmri-rest" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        brkraw fmri rest
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#brkraw-fmri-qc" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        brkraw fmri qc
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#motion-correction" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Motion correction
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../viewer/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Viewer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../methods/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Methods
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sidecar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    BIDS sidecar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Development
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Development
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../dev/releasing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Releasing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#input" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Input
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#output-options-same-as-brkraw-convert" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Output options (same as brkraw convert)
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Output options (same as brkraw convert)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#output-naming" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Output naming
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#output-folder-rule" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Output folder rule
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#sidecars" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sidecars
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#brkraw-fmri-glm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        brkraw fmri glm
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#brkraw-fmri-average" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        brkraw fmri average
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#brkraw-fmri-rest" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        brkraw fmri rest
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#brkraw-fmri-qc" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        brkraw fmri qc
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#motion-correction" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Motion correction
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="command-line">Command line</h1>
+<pre><code>brkraw fmri glm|average|rest|qc [input] [options]
+</code></pre>
+<p>All four sub-commands share the input and output options below. Errors (bad option, missing file,
+an existing result without <code>--overwrite</code>) print <code>error: ...</code> to stderr and exit with status 2.</p>
+<h2 id="input">Input</h2>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>path</code></td>
+<td>Bruker dataset. Omit it with <code>--nifti</code>.</td>
+</tr>
+<tr>
+<td><code>-s, --scan-id ID [ID ...]</code></td>
+<td>Scan id(s). Required with a dataset; several ids are processed one after another.</td>
+</tr>
+<tr>
+<td><code>-r, --reco-id N</code></td>
+<td>Reco id (default 1).</td>
+</tr>
+<tr>
+<td><code>--nifti FILE</code></td>
+<td>A 4D NIfTI file instead of a dataset (cannot be combined with a path or <code>-s</code>).</td>
+</tr>
+<tr>
+<td><code>--mask FILE</code></td>
+<td>3D mask NIfTI (voxels &gt; 0). Default: an intensity mask (temporal mean above 20 % of its 98th percentile).</td>
+</tr>
+<tr>
+<td><code>--tr SECONDS</code></td>
+<td>Repetition time. Default: the NIfTI header. Required when the header has none.</td>
+</tr>
+</tbody>
+</table>
+<p>The input must be a 4D series (x, y, z, t). A scan with several slice packs is not supported.</p>
+<h2 id="output-options-same-as-brkraw-convert">Output options (same as <code>brkraw convert</code>)</h2>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>-o, --output PATH</code></td>
+<td>Same rule as <code>brkraw convert</code>: a file only when the path ends with <code>.nii</code> or <code>.nii.gz</code> (its stem becomes the base name, one scan only); anything else is a folder. Default: the current folder.</td>
+</tr>
+<tr>
+<td><code>--prefix TEXT</code></td>
+<td>Base name instead of the layout name; <code>{Key}</code> layout tags work with a dataset. Not with a file <code>-o</code>. With several scans <code>_scan-&lt;id&gt;</code> is appended.</td>
+</tr>
+<tr>
+<td><code>-M, --context-map FILE</code></td>
+<td>Context map YAML.</td>
+</tr>
+<tr>
+<td><code>--no-context-map</code></td>
+<td>Ignore any context map.</td>
+</tr>
+<tr>
+<td><code>-c, --sidecar</code></td>
+<td>Write a JSON sidecar next to every NIfTI map.</td>
+</tr>
+<tr>
+<td><code>--no-compress</code></td>
+<td>Write <code>.nii</code> instead of <code>.nii.gz</code>.</td>
+</tr>
+<tr>
+<td><code>--overwrite</code></td>
+<td>Replace existing results. Without it an existing file stops the run.</td>
+</tr>
+<tr>
+<td><code>--label TEXT</code></td>
+<td>Adds <code>desc-&lt;label&gt;</code> before the result name, so several models can live side by side.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="output-naming">Output naming</h3>
+<pre><code>&lt;layout name&gt;[_desc-&lt;label&gt;]_&lt;result&gt;.nii.gz
+</code></pre>
+<p>The layout name is what brkraw would use for the scan: the context map <code>layout_template</code> when a map
+applies, otherwise the brkraw config <code>layout_template</code> / <code>layout_entries</code>, including the slicepack
+suffix. <code>--prefix</code> replaces it. For <code>--nifti</code> input the base name is the NIfTI file stem.</p>
+<p>Results: <code>contrast-&lt;name&gt;_stat-&lt;beta|se|t|z|p&gt;</code> (GLM; F contrasts give <code>F</code>, <code>z</code>, <code>p</code>),
+<code>desc-&lt;metric&gt;</code> (<code>alff</code>, <code>falff</code>, <code>reho</code>, <code>fcs</code>, <code>seedfc-&lt;name&gt;</code>, <code>tsnr</code>, <code>mean</code>, <code>std</code>), and tables
+<code>average.tsv</code>, <code>connectivity.tsv</code>, <code>qc.json</code>, <code>motion.tsv</code>.</p>
+<h3 id="output-folder-rule">Output folder rule</h3>
+<ol>
+<li>The base location is the <code>-o</code> folder (or the folder of a <code>-o</code> path ending in <code>.nii</code>/<code>.nii.gz</code>), or the current folder.</li>
+<li>The brkraw config key <code>fmri.output_dir</code> is joined to it. Set it with<pre><code>brkraw config set fmri.output_dir derivatives/fmri
+</code></pre>
+</li>
+</ol>
+<p>A relative value is joined to the base (<code>/data/out</code> + <code>derivatives/fmri</code> gives
+   <code>/data/out/derivatives/fmri/</code>). An absolute value is used as is. Unset: the base itself.
+   A relative value is recommended.
+3. Folders are created when writing. A layout that renders sub-folders (for example
+   <code>sub-01/func/...</code>) keeps them under that folder.</p>
+<h3 id="sidecars">Sidecars</h3>
+<p>With <code>-c</code> every map gets <code>&lt;name&gt;.json</code> with <code>Sources</code>, <code>RepetitionTime</code> and, per command, the model
+(HRF, drift cutoff, AR order, derivatives, regressors), contrast name and vector, degrees of freedom,
+the preprocessing record, band, seed or neighbourhood. Tables (<code>.tsv</code>, <code>qc.json</code>) have no sidecar.</p>
+<h2 id="brkraw-fmri-glm">brkraw fmri glm</h2>
+<p>General linear model with contrasts (<a href="../methods/#glm">methods</a>).</p>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>--events TSV</code></td>
+<td>Required. events.tsv with <code>onset</code>, <code>duration</code>, <code>trial_type</code>.</td>
+</tr>
+<tr>
+<td><code>--contrast NAME=EXPR</code></td>
+<td>Repeatable. A vector <code>1,-1,0</code> (zero padded) or an expression over regressor names (<code>a-b</code>, <code>2*a-b</code>). Default: one contrast per condition.</td>
+</tr>
+<tr>
+<td><code>--drift-cutoff HZ</code></td>
+<td>Cosine drift cutoff (default 1/128 Hz).</td>
+</tr>
+<tr>
+<td><code>--derivative time\|dispersion</code></td>
+<td>Repeatable; adds an HRF derivative regressor.</td>
+</tr>
+<tr>
+<td><code>--ar1</code></td>
+<td>AR(1) whitening.</td>
+</tr>
+<tr>
+<td><code>--discard N</code></td>
+<td>Drop the first N volumes (event onsets are shifted accordingly).</td>
+</tr>
+<tr>
+<td><code>--motion FILE</code></td>
+<td>Motion parameters, 6 columns <code>tx ty tz rx ry rz</code> (mm, rad), used as confounds.</td>
+</tr>
+<tr>
+<td><code>--motion-correct</code></td>
+<td>Realign the series first (see <a href="#motion-correction">Motion correction</a>) and use the estimated parameters as confounds. Cannot be combined with <code>--motion</code>.</td>
+</tr>
+</tbody>
+</table>
+<pre><code>brkraw fmri glm /data/study -s 5 --events events.tsv \
+    --contrast "stim=stim" --contrast "stim-rest=stim-rest" \
+    --derivative time --ar1 --label ar1 -c -o out/
+</code></pre>
+<p>writes <code>out/&lt;layout&gt;_desc-ar1_contrast-stim_stat-t.nii.gz</code> and so on for beta, se, t, z, p.</p>
+<h2 id="brkraw-fmri-average">brkraw fmri average</h2>
+<p>Event-related or block averages of the mask-mean time series, written to <code>&lt;base&gt;_average.tsv</code>
+(columns <code>condition</code>, <code>time</code>, <code>mean</code>, <code>sem</code>).</p>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>--events TSV</code></td>
+<td>Required.</td>
+</tr>
+<tr>
+<td><code>--pre S</code>, <code>--post S</code></td>
+<td>Window before and after onset (defaults 2 and 20 s).</td>
+</tr>
+<tr>
+<td><code>--block-duration S</code></td>
+<td>Block average of this duration instead of an epoch average.</td>
+</tr>
+<tr>
+<td><code>--recovery S</code></td>
+<td>Recovery time after a block (default 0).</td>
+</tr>
+<tr>
+<td><code>--discard N</code></td>
+<td>Drop the first N volumes.</td>
+</tr>
+</tbody>
+</table>
+<pre><code>brkraw fmri average --nifti func.nii.gz --tr 2 --events events.tsv --block-duration 20 --recovery 10
+</code></pre>
+<h2 id="brkraw-fmri-rest">brkraw fmri rest</h2>
+<p>Resting-state preprocessing (optional motion correction first) and metric maps. Steps run in this order:
+discard, detrend, regression, band-pass, smoothing.</p>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>--discard N</code></td>
+<td>Drop the first N volumes.</td>
+</tr>
+<tr>
+<td><code>--detrend ORDER</code></td>
+<td>Polynomial detrend.</td>
+</tr>
+<tr>
+<td><code>--motion FILE</code></td>
+<td>Motion parameters (6 columns).</td>
+</tr>
+<tr>
+<td><code>--motion-correct</code></td>
+<td>Realign first and use the estimated parameters; writes <code>&lt;base&gt;_motion.tsv</code>. Cannot be combined with <code>--motion</code>.</td>
+</tr>
+<tr>
+<td><code>--regress-motion 6\|12\|24</code></td>
+<td>Regress the motion model (needs <code>--motion</code> or <code>--motion-correct</code>).</td>
+</tr>
+<tr>
+<td><code>--regress-global</code></td>
+<td>Regress the mask-mean signal.</td>
+</tr>
+<tr>
+<td><code>--bandpass LOW HIGH</code></td>
+<td>Band-pass in Hz.</td>
+</tr>
+<tr>
+<td><code>--smooth FWHM_MM</code></td>
+<td>Gaussian smoothing.</td>
+</tr>
+<tr>
+<td><code>--metrics LIST</code></td>
+<td>Comma list of <code>alff,falff,reho,fcs</code> (default all).</td>
+</tr>
+<tr>
+<td><code>--band LOW HIGH</code></td>
+<td>ALFF/fALFF band in Hz (default 0.01 0.1).</td>
+</tr>
+<tr>
+<td><code>--seed NAME=I,J,K</code></td>
+<td>Repeatable. Seed voxel (indices) for seed FC (<code>desc-seedfc-NAME</code>, Fisher z).</td>
+</tr>
+<tr>
+<td><code>--labels FILE</code></td>
+<td>Label-index NIfTI; writes the ROI connectivity matrix <code>connectivity.tsv</code>.</td>
+</tr>
+</tbody>
+</table>
+<pre><code>brkraw fmri rest --nifti rest.nii.gz --detrend 1 --regress-motion 12 --motion rest.par \
+    --bandpass 0.01 0.1 --seed pcc=20,31,8 -o out/
+</code></pre>
+<h2 id="brkraw-fmri-qc">brkraw fmri qc</h2>
+<p>Writes <code>desc-tsnr</code>, <code>desc-mean</code>, <code>desc-std</code> maps and <code>qc.json</code>; with <code>--motion</code> or <code>--motion-correct</code> also <code>motion.tsv</code>
+(motion columns, <code>framewise_displacement</code>, <code>dvars</code>).</p>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>--motion FILE</code></td>
+<td>Motion parameters (6 columns).</td>
+</tr>
+<tr>
+<td><code>--motion-correct</code></td>
+<td>Realign first and use the estimated parameters. Cannot be combined with <code>--motion</code>.</td>
+</tr>
+<tr>
+<td><code>--radius MM</code></td>
+<td>Rotation radius for FD (default 5).</td>
+</tr>
+<tr>
+<td><code>--fd-thr</code>, <code>--dvars-thr</code></td>
+<td>Spike thresholds (defaults 0.5 and 1.5).</td>
+</tr>
+</tbody>
+</table>
+<h2 id="motion-correction">Motion correction</h2>
+<p><code>--motion-correct</code> (on <code>glm</code>, <code>rest</code> and <code>qc</code>) realigns every volume to the mean volume with a
+rigid-body model (6 parameters <code>tx ty tz rx ry rz</code>, mm and radians), then continues with the
+realigned data. The parameters are written to <code>&lt;base&gt;_motion.tsv</code> and used as confounds. Giving
+<code>--motion</code> together with <code>--motion-correct</code> is an error (exit status 2). The current implementation
+is pure numpy; a Rust core is planned. See <a href="../methods/#motion">Methods</a>.</p>
+<pre><code>brkraw fmri rest /data/study -s 7 --motion-correct --regress-motion 12 -o out/
+</code></pre>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": [], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>

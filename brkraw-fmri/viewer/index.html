@@ -1,0 +1,984 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Functional MRI add-on for brkraw.">
+      
+      
+      
+      
+        <link rel="prev" href="../cli/">
+      
+      
+        <link rel="next" href="../methods/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Viewer - brkraw-fmri</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#viewer-tab" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="brkraw-fmri" class="md-header__button md-logo" aria-label="brkraw-fmri" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            brkraw-fmri
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Viewer
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/BrkRaw/brkraw-fmri" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    BrkRaw/brkraw-fmri
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="brkraw-fmri" class="md-nav__button md-logo" aria-label="brkraw-fmri" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    brkraw-fmri
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/BrkRaw/brkraw-fmri" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    BrkRaw/brkraw-fmri
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cli/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Command line
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Viewer
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Viewer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#top-bar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Top bar
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#bottom-bar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Bottom bar
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#preprocess" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Preprocess
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#brain-mask" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Brain mask
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#paradigm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Paradigm
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#average" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Average
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#glm-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        GLM model
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#glm-results" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        GLM results
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#resting-state" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Resting state
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#qc" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        QC
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cache" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cache
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#opening-a-nifti-file" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Opening a NIfTI file
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#save" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Save
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../methods/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Methods
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sidecar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    BIDS sidecar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Development
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Development
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../dev/releasing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Releasing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#top-bar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Top bar
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#bottom-bar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Bottom bar
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#preprocess" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Preprocess
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#brain-mask" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Brain mask
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#paradigm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Paradigm
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#average" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Average
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#glm-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        GLM model
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#glm-results" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        GLM results
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#resting-state" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Resting state
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#qc" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        QC
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cache" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cache
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#opening-a-nifti-file" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Opening a NIfTI file
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#save" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Save
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="viewer-tab">Viewer tab</h1>
+<p>!!! note "Viewer version"
+    brkraw-fmri 0.1.x is the line for brkraw-viewer 0.5.x: the <code>viewer</code> extra is
+    <code>brkraw-viewer&gt;=0.5.0,&lt;0.6</code>. brkraw-fmri 0.2.0 is for viewer 0.6 and
+    uses the viewer's open data.</p>
+<p>With brkraw-viewer &gt;= 0.5.0 installed (<code>pip install "brkraw-fmri[viewer]"</code>) the viewer shows an
+<strong>fMRI</strong> tab for the loaded scan. The tab reads the whole 4D series of the raw scan shown in the viewer
+(not only NIfTI); events outside the run are refused with a clear message. Errors appear in the status
+line; the viewer keeps running.</p>
+<h2 id="top-bar">Top bar</h2>
+<p>The tab row is pinned at the top of the tab. One row holds the TR (s) field with a <strong>Use</strong> button, the <strong>View</strong> selector (Raw, Preprocessed, Averaged;
+what is shown in the viewer) and the action buttons. The volume TR is
+entered by the user and is not filled in automatically, because header TR values can be per excitation;
+<strong>Use</strong> copies the header value, so check it before you run an analysis. <strong>Save all results...</strong> writes every
+finished result (see <a href="#save">Save</a>).</p>
+<p>A second row holds the analysis controls. Every control on the top bar has a tooltip; hover a label to read it.</p>
+<ul>
+<li><strong>Mask</strong>: the region GLM, Resting state and QC run in; saved maps are 0 outside it. <code>auto (intensity)</code> builds
+  one from the signal; a file or a label layer can be chosen.</li>
+<li><strong>Mask value</strong>: with a label layer as Mask, empty means every non-zero voxel and a number means only that
+  label value.</li>
+<li><strong>Atlas (ROIs)</strong>: a label volume for region-wise work (FC between regions, ROI time series and averages,
+  label seeds). Unlike Mask it does not restrict the analysis.</li>
+<li><strong>Plot markers</strong>: how paradigm events are drawn on time-series and motion plots: <code>bands</code> (event spans),
+  <code>lines</code> (onset lines) or <code>off</code>.</li>
+</ul>
+<p>Scrolling a tab no longer leaves a gap above the content, also when the content fits and the scroll bar is
+inactive. The rows of every tab (Preprocess, Brain mask, Paradigm, Average, GLM model, Resting state, QC) sit
+on one aligned label/field grid.</p>
+<p>Sub-tabs, in order: <strong>Preprocess</strong>, <strong>Brain mask</strong>, <strong>Paradigm</strong>, <strong>Average</strong>, <strong>GLM model</strong>,
+<strong>GLM results</strong>, <strong>Resting state</strong>, <strong>QC</strong>.</p>
+<h2 id="bottom-bar">Bottom bar</h2>
+<p>A bottom bar shared by all sub-tabs holds the progress bar, the status text, <strong>Run</strong>, <strong>Cancel</strong> (stops the
+running job) and <strong>Log</strong>. <strong>Log</strong> opens the viewer's shared Log window; it needs brkraw-viewer &gt;= 0.5.0 and
+is hidden with older viewers. The preprocessing progress bar is weighted by the cost of each step, so it
+advances evenly through the whole pipeline.</p>
+<p>Each analysis action (Average, GLM, Resting state, QC) has its own <strong>Input data</strong> choice, so the data an
+action reads does not depend on the View selector. The GLM on Averaged data is set up automatically.</p>
+<p>When the scan changes, the layers and results of the previous scan are removed.</p>
+<h2 id="preprocess">Preprocess</h2>
+<p>Works for task and resting-state data. Steps: discard volumes, motion correction (see
+<a href="../methods/#motion">Methods</a>), detrend, high-pass or band-pass filtering, nuisance regression and
+smoothing, and a final <strong>Normalise</strong> step (none, grand-mean, % signal change or z-score). Cutoffs are shown in Hz; a warning appears when a cutoff cycle clashes with the cycle of the
+task events. The result is selectable as <strong>Preprocessed</strong> in the View selector and as input data of the other actions.
+Motion corrected data is kept and cached, and motion parameter and FD plots are shown.</p>
+<h2 id="brain-mask">Brain mask</h2>
+<p>Computes a brain mask with the niseg Python API. The tab works only when niseg is installed in the same
+environment as the viewer; install niseg and its models there (models are looked up in <code>NISEG_HOME</code>, or
+<code>~/.niseg</code> when it is not set). Without niseg the tab is disabled and shows an install hint. Choose the
+<strong>model</strong> and <strong>device</strong> (cpu or gpu) and the <strong>input</strong> in the tab, then <strong>Run</strong>.</p>
+<p>The input is <strong>Mean of data</strong> or <strong>Underlay</strong>. Underlay is enabled when the viewer offers
+<code>viewer_api.get_underlay</code> (brkraw-viewer &gt;= 0.5.0) and an underlay is chosen. niseg always runs on the
+underlay at its native (higher) resolution. When that grid differs from the functional grid, the resulting
+mask is down-sampled with nearest neighbour to the functional grid. A hint line shows both grids, and the
+record and QC line states <code>resample=none</code> or <code>resample=nearest-to-functional</code>.</p>
+<p>The mask becomes a label layer, usable as <strong>Mask</strong> elsewhere, and a mask QC line reports the volume (mm3),
+the number of connected components and the fraction of the largest component.</p>
+<h2 id="paradigm">Paradigm</h2>
+<p>The event table (<code>onset</code>, <code>duration</code>, <code>trial_type</code>). Add or remove rows, <strong>Generate blocks</strong> (first onset,
+on, off, repeats, condition; the default condition name is <code>event</code>), <strong>Load events.tsv</strong>, <strong>Save events.tsv</strong>.</p>
+<h2 id="average">Average</h2>
+<p>Image-level epoch average: pre + onset + post seconds around each event, shown in the viewer as % change.
+The result is selectable as <strong>Averaged</strong> in the View selector, and can be used as input data of the GLM.
+The average image also shows its SEM, and plots show the SEM across events and event markers.</p>
+<h2 id="glm-model">GLM model</h2>
+<p>Shows its model and HRF. The HRF peak, undershoot and ratio are editable; the SPM canonical HRF has its
+own label, and a block (boxcar) option is available. Other options: drift cutoff, AR(1), display
+threshold and contrasts, one per line as <code>name: v1 v2 ...</code>; default contrasts are filled in from the
+events. <strong>Run</strong> computes and saves all maps but adds only the chosen maps as layers. The threshold and the
+mask are applied as NaN, so masked voxels are transparent. The time plot shows the data with the fitted
+model.</p>
+<h2 id="glm-results">GLM results</h2>
+<p>Maps and clusters of the last GLM run, in three sub-tabs: <strong>Display</strong>, <strong>Layers</strong> and <strong>Clusters</strong>.
+<strong>Apply</strong> applies the display threshold. The <strong>Maps</strong> table lists the maps; <strong>Show</strong> adds or removes the
+map's layer in the viewer. Every map kind is NaN outside the mask and below the threshold, so those voxels
+are transparent. Clusters use one shared threshold and the GLM mask. The cluster
+table lists size, peak and p (FWE), and <strong>go to peak</strong> or <strong>go to centroid</strong> moves the crosshair. Clusters
+are named R1 / C1 (region and cluster), or by their label as <code>label #n</code>. The minimum cluster size is set
+automatically by a Monte Carlo cluster-extent test (FWE p &lt; 0.05), or you can type a size.</p>
+<p>The <strong>Range</strong> row sets the display range of the shown maps: <strong>Min</strong> and <strong>Max</strong>, and <strong>Auto</strong> (on by
+default). With Auto on, choose <strong>Symmetric</strong> (-max..max of the absolute values) or <strong>From data</strong> (1st to 99th
+percentile of the shown maps). Changing the colour map or the range updates the shown layers in place,
+without refitting. Colour maps come from the viewer; <strong>jet</strong> needs brkraw-viewer &gt;= 0.5.0.</p>
+<h2 id="resting-state">Resting state</h2>
+<p>The whole-brain maps come first (ALFF, fALFF, ReHo, FC strength), then the <strong>Seed FC</strong> section. An option
+restricts the calculation to the mask. <strong>Mask</strong>, <strong>Atlas (ROIs)</strong> and the seed are taken from the viewer's label
+layers. <strong>Calculate</strong> computes the first metric only.</p>
+<p>The results table has the columns <strong>Show</strong>, <strong>Map</strong>, <strong>Colour map</strong>, <strong>Min</strong>, <strong>Max</strong>, <strong>Auto</strong> and <strong>Sym</strong>.
+As in GLM results, <strong>Show</strong> adds or removes an "RS ..." layer for the map.</p>
+<h2 id="qc">QC</h2>
+<p>FD radius, <strong>Run QC</strong> (FD and DVARS traces, spikes, summary) and <strong>Carpet</strong>. The temporal SNR (tSNR) is
+reported in a summary line and a histogram, and the QC maps table lists the tSNR, mean and SD maps; each
+can be shown as a "QC tSNR", "QC mean" or "QC SD" layer.
+Motion parameters can be loaded from a file.</p>
+<p><strong>QC report</strong> writes a PDF or PNG report of the QC results; it needs matplotlib
+(<code>pip install "brkraw-fmri[report]"</code>).</p>
+<h2 id="cache">Cache</h2>
+<p>Preprocessed and averaged data are cached in the brkraw cache folder as
+<code>&lt;brkraw cache&gt;/fmri/&lt;data&gt;_&lt;proc&gt;.npy</code> plus a <code>.json</code>, stored as int16 with slope and intercept.
+Inspect or clear it with <code>brkraw cache info</code> and <code>brkraw cache clear</code>.</p>
+<h2 id="opening-a-nifti-file">Opening a NIfTI file</h2>
+<p>The <strong>NIfTI file...</strong> button opens a 4D NIfTI in the Viewer tab through the viewer's external image mode.
+The TR is read from the NIfTI header. While the mode is active the loaded dataset is unloaded, results
+always become layers, saving maps and tables is disabled (loading and saving <code>events.tsv</code> still works),
+and opening a dataset leaves the mode.</p>
+<h2 id="save">Save</h2>
+<p><strong>Save all results...</strong> (disabled for an external NIfTI image) writes every finished result (all GLM maps,
+not only the shown one; resting-state maps and FC tables <code>fc_matrix.csv</code>, <code>fc_timeseries.csv</code>,
+<code>fc_matrix.json</code>; QC maps; averages), using the viewer's own
+output rules: the Convert tab's output folder, the scan's rendered layout name, the viewer's sidecar
+switch and compression setting. The config key <code>fmri.output_dir</code> is joined to the output folder exactly
+as in the <a href="../cli/#output-folder-rule">CLI</a>. Files are <code>&lt;layout name&gt;[_desc-&lt;label&gt;]_&lt;result&gt;</code>: maps as
+NIfTI, plus <code>qc.json</code>, <code>motion.tsv</code> (when motion parameters exist) and <code>average.tsv</code>. When a file exists
+the viewer asks before overwriting it.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": [], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
